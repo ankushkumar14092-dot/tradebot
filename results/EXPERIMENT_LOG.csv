@@ -1,0 +1,861 @@
+family,fold,params,train_sharpe,val_sharpe,val_trades
+BASE long only,1,{},-0.4212,0.8713,1
+BASE long only,2,{},0.227,-0.7144,1
+BASE long only,3,{},0.4195,-2.2495,1
+BASE long only,4,{},-0.4502,1.3691,1
+BASE long only,5,{},-0.439,-0.8515,1
+NEWS naive sentiment,1,"{""cat"": null, ""hold"": 3}",-2.4538,-1.819,519
+NEWS naive sentiment,1,"{""cat"": null, ""hold"": 12}",-1.7897,-1.9053,433
+NEWS naive sentiment,1,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 3}",-1.7069,0.6817,86
+NEWS naive sentiment,1,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 12}",-0.031,1.3964,73
+NEWS naive sentiment,1,"{""cat"": ""ENERGY_COSTS"", ""hold"": 3}",-1.9015,-1.4489,290
+NEWS naive sentiment,1,"{""cat"": ""ENERGY_COSTS"", ""hold"": 12}",-0.3159,-0.7622,118
+NEWS naive sentiment,1,"{""cat"": ""GEOPOLITICS"", ""hold"": 3}",-0.6736,-1.1441,113
+NEWS naive sentiment,1,"{""cat"": ""GEOPOLITICS"", ""hold"": 12}",-0.4405,0.4759,88
+NEWS naive sentiment,1,"{""cat"": ""INVENTORIES"", ""hold"": 3}",-1.6146,-1.7104,260
+NEWS naive sentiment,1,"{""cat"": ""INVENTORIES"", ""hold"": 12}",-1.0332,-2.0828,119
+NEWS naive sentiment,1,"{""cat"": ""MACRO"", ""hold"": 3}",-0.1397,-1.1742,93
+NEWS naive sentiment,1,"{""cat"": ""MACRO"", ""hold"": 12}",-0.2474,-0.9588,78
+NEWS naive sentiment,1,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 3}",-0.1187,-1.1442,115
+NEWS naive sentiment,1,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 12}",0.6896,-1.8667,89
+NEWS naive sentiment,1,"{""cat"": ""PRODUCTION"", ""hold"": 3}",-1.5305,0.1975,88
+NEWS naive sentiment,1,"{""cat"": ""PRODUCTION"", ""hold"": 12}",0.7955,0.7785,71
+NEWS naive sentiment,1,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 3}",-1.8218,-0.0768,277
+NEWS naive sentiment,1,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 12}",-0.474,0.1276,113
+NEWS naive sentiment,1,"{""cat"": ""TRADE_POLICY"", ""hold"": 3}",-0.4809,-1.5476,92
+NEWS naive sentiment,1,"{""cat"": ""TRADE_POLICY"", ""hold"": 12}",-0.1074,-1.5233,73
+NEWS naive sentiment,2,"{""cat"": null, ""hold"": 3}",-2.1116,-0.9336,552
+NEWS naive sentiment,2,"{""cat"": null, ""hold"": 12}",-1.8839,-0.5875,485
+NEWS naive sentiment,2,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 3}",-1.2523,-0.2963,102
+NEWS naive sentiment,2,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 12}",0.3069,-0.2662,87
+NEWS naive sentiment,2,"{""cat"": ""ENERGY_COSTS"", ""hold"": 3}",-1.6214,-0.272,283
+NEWS naive sentiment,2,"{""cat"": ""ENERGY_COSTS"", ""hold"": 12}",-0.6726,-0.2782,125
+NEWS naive sentiment,2,"{""cat"": ""GEOPOLITICS"", ""hold"": 3}",-1.0357,1.2757,108
+NEWS naive sentiment,2,"{""cat"": ""GEOPOLITICS"", ""hold"": 12}",0.5037,1.7097,86
+NEWS naive sentiment,2,"{""cat"": ""INVENTORIES"", ""hold"": 3}",-1.6588,-1.0796,271
+NEWS naive sentiment,2,"{""cat"": ""INVENTORIES"", ""hold"": 12}",-1.6063,0.9225,118
+NEWS naive sentiment,2,"{""cat"": ""MACRO"", ""hold"": 3}",-0.158,-0.9849,94
+NEWS naive sentiment,2,"{""cat"": ""MACRO"", ""hold"": 12}",-0.4317,-0.0998,79
+NEWS naive sentiment,2,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 3}",-0.11,-1.0231,96
+NEWS naive sentiment,2,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 12}",0.0123,-1.5884,76
+NEWS naive sentiment,2,"{""cat"": ""PRODUCTION"", ""hold"": 3}",-0.4845,-0.0872,96
+NEWS naive sentiment,2,"{""cat"": ""PRODUCTION"", ""hold"": 12}",1.2026,-1.9261,78
+NEWS naive sentiment,2,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 3}",-0.6592,-1.1862,294
+NEWS naive sentiment,2,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 12}",0.0778,-0.2353,135
+NEWS naive sentiment,2,"{""cat"": ""TRADE_POLICY"", ""hold"": 3}",-0.8234,0.4244,103
+NEWS naive sentiment,2,"{""cat"": ""TRADE_POLICY"", ""hold"": 12}",-0.6001,0.5358,84
+NEWS naive sentiment,3,"{""cat"": null, ""hold"": 3}",-1.4659,-2.5679,578
+NEWS naive sentiment,3,"{""cat"": null, ""hold"": 12}",-1.1794,-2.3424,498
+NEWS naive sentiment,3,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 3}",-0.3751,-2.7938,102
+NEWS naive sentiment,3,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 12}",0.3249,-0.8239,89
+NEWS naive sentiment,3,"{""cat"": ""ENERGY_COSTS"", ""hold"": 3}",-0.8045,-1.1226,300
+NEWS naive sentiment,3,"{""cat"": ""ENERGY_COSTS"", ""hold"": 12}",-0.3798,-0.6182,138
+NEWS naive sentiment,3,"{""cat"": ""GEOPOLITICS"", ""hold"": 3}",-0.0466,-0.7989,116
+NEWS naive sentiment,3,"{""cat"": ""GEOPOLITICS"", ""hold"": 12}",1.2541,-0.0603,92
+NEWS naive sentiment,3,"{""cat"": ""INVENTORIES"", ""hold"": 3}",-2.016,-0.166,266
+NEWS naive sentiment,3,"{""cat"": ""INVENTORIES"", ""hold"": 12}",-1.15,1.62,113
+NEWS naive sentiment,3,"{""cat"": ""MACRO"", ""hold"": 3}",-0.6604,-2.1734,105
+NEWS naive sentiment,3,"{""cat"": ""MACRO"", ""hold"": 12}",-0.168,-2.9545,85
+NEWS naive sentiment,3,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 3}",-0.3921,-1.046,116
+NEWS naive sentiment,3,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 12}",-0.5632,-0.8046,96
+NEWS naive sentiment,3,"{""cat"": ""PRODUCTION"", ""hold"": 3}",-0.2009,0.3562,102
+NEWS naive sentiment,3,"{""cat"": ""PRODUCTION"", ""hold"": 12}",0.2592,-0.2484,79
+NEWS naive sentiment,3,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 3}",-0.45,-3.6801,291
+NEWS naive sentiment,3,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 12}",0.232,-3.1286,129
+NEWS naive sentiment,3,"{""cat"": ""TRADE_POLICY"", ""hold"": 3}",-0.4292,-0.787,114
+NEWS naive sentiment,3,"{""cat"": ""TRADE_POLICY"", ""hold"": 12}",-0.211,-1.1412,87
+NEWS naive sentiment,4,"{""cat"": null, ""hold"": 3}",-1.7119,-1.9076,544
+NEWS naive sentiment,4,"{""cat"": null, ""hold"": 12}",-1.6222,-1.6904,462
+NEWS naive sentiment,4,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 3}",-0.6037,-2.342,85
+NEWS naive sentiment,4,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 12}",0.3106,-0.4251,73
+NEWS naive sentiment,4,"{""cat"": ""ENERGY_COSTS"", ""hold"": 3}",-1.0204,-0.5867,298
+NEWS naive sentiment,4,"{""cat"": ""ENERGY_COSTS"", ""hold"": 12}",-0.5883,0.7302,131
+NEWS naive sentiment,4,"{""cat"": ""GEOPOLITICS"", ""hold"": 3}",-0.282,0.0598,104
+NEWS naive sentiment,4,"{""cat"": ""GEOPOLITICS"", ""hold"": 12}",0.7329,0.5438,80
+NEWS naive sentiment,4,"{""cat"": ""INVENTORIES"", ""hold"": 3}",-1.0815,-2.1643,273
+NEWS naive sentiment,4,"{""cat"": ""INVENTORIES"", ""hold"": 12}",-0.1576,-1.4601,152
+NEWS naive sentiment,4,"{""cat"": ""MACRO"", ""hold"": 3}",-1.443,-0.4678,97
+NEWS naive sentiment,4,"{""cat"": ""MACRO"", ""hold"": 12}",-1.2951,-0.7784,74
+NEWS naive sentiment,4,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 3}",-1.0441,-1.2363,109
+NEWS naive sentiment,4,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 12}",-1.4963,-0.1059,86
+NEWS naive sentiment,4,"{""cat"": ""PRODUCTION"", ""hold"": 3}",0.1341,-0.9146,96
+NEWS naive sentiment,4,"{""cat"": ""PRODUCTION"", ""hold"": 12}",-0.301,0.0749,85
+NEWS naive sentiment,4,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 3}",-1.4497,-1.4432,287
+NEWS naive sentiment,4,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 12}",-0.8501,-0.3541,111
+NEWS naive sentiment,4,"{""cat"": ""TRADE_POLICY"", ""hold"": 3}",-0.739,-1.688,99
+NEWS naive sentiment,4,"{""cat"": ""TRADE_POLICY"", ""hold"": 12}",-0.7719,0.282,83
+NEWS naive sentiment,5,"{""cat"": null, ""hold"": 3}",-1.8372,-2.8044,552
+NEWS naive sentiment,5,"{""cat"": null, ""hold"": 12}",-1.5827,-2.9803,459
+NEWS naive sentiment,5,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 3}",-1.7247,-2.5167,100
+NEWS naive sentiment,5,"{""cat"": ""ANALYST_RESEARCH"", ""hold"": 12}",-0.441,-0.8149,84
+NEWS naive sentiment,5,"{""cat"": ""ENERGY_COSTS"", ""hold"": 3}",-0.6409,-2.1729,296
+NEWS naive sentiment,5,"{""cat"": ""ENERGY_COSTS"", ""hold"": 12}",-0.0442,-1.4631,111
+NEWS naive sentiment,5,"{""cat"": ""GEOPOLITICS"", ""hold"": 3}",0.2701,-1.1877,97
+NEWS naive sentiment,5,"{""cat"": ""GEOPOLITICS"", ""hold"": 12}",0.8785,-1.3177,78
+NEWS naive sentiment,5,"{""cat"": ""INVENTORIES"", ""hold"": 3}",-1.186,-0.526,281
+NEWS naive sentiment,5,"{""cat"": ""INVENTORIES"", ""hold"": 12}",0.4102,0.3871,137
+NEWS naive sentiment,5,"{""cat"": ""MACRO"", ""hold"": 3}",-1.23,-2.1349,98
+NEWS naive sentiment,5,"{""cat"": ""MACRO"", ""hold"": 12}",-1.3234,-1.0916,80
+NEWS naive sentiment,5,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 3}",-1.1216,0.365,91
+NEWS naive sentiment,5,"{""cat"": ""PHYSICAL_DEMAND"", ""hold"": 12}",-0.7808,0.8802,76
+NEWS naive sentiment,5,"{""cat"": ""PRODUCTION"", ""hold"": 3}",-0.2339,1.9024,110
+NEWS naive sentiment,5,"{""cat"": ""PRODUCTION"", ""hold"": 12}",-0.7381,1.0622,88
+NEWS naive sentiment,5,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 3}",-2.0312,-3.3727,288
+NEWS naive sentiment,5,"{""cat"": ""SUPPLY_DISRUPTION"", ""hold"": 12}",-1.1953,-2.455,110
+NEWS naive sentiment,5,"{""cat"": ""TRADE_POLICY"", ""hold"": 3}",-0.6367,-0.4246,92
+NEWS naive sentiment,5,"{""cat"": ""TRADE_POLICY"", ""hold"": 12}",-0.0694,1.1112,75
+NEWS Fri energy fixed,1,{},7.8183,3.7266,34
+NEWS Fri energy fixed,2,{},6.0582,6.6134,34
+NEWS Fri energy fixed,3,{},5.2645,4.9599,34
+NEWS Fri energy fixed,4,{},4.4017,-1.0525,34
+NEWS Fri energy fixed,5,{},3.9675,-0.5467,34
+NEWS Thu supply fixed,1,{},7.7295,3.7479,34
+NEWS Thu supply fixed,2,{},6.3198,5.5911,34
+NEWS Thu supply fixed,3,{},5.2625,4.7408,34
+NEWS Thu supply fixed,4,{},4.1028,0.2928,34
+NEWS Thu supply fixed,5,{},3.7717,0.2549,34
+NEWS Thu+Fri fixed,1,{},10.7637,5.5466,53
+NEWS Thu+Fri fixed,2,{},9.0718,8.3614,56
+NEWS Thu+Fri fixed,3,{},7.5065,6.9273,61
+NEWS Thu+Fri fixed,4,{},5.833,-0.4871,58
+NEWS Thu+Fri fixed,5,{},5.4616,-0.138,58
+NEWS Mon inventories fixed,1,{},-0.6374,2.4237,34
+NEWS Mon inventories fixed,2,{},0.9155,1.1155,34
+NEWS Mon inventories fixed,3,{},1.2387,1.6438,34
+NEWS Mon inventories fixed,4,{},1.7318,1.3946,34
+NEWS Mon inventories fixed,5,{},1.3269,2.4456,34
+NEWS Mon-Wed inventories fixed,1,{},0.057,2.4264,65
+NEWS Mon-Wed inventories fixed,2,{},0.6299,2.4107,66
+NEWS Mon-Wed inventories fixed,3,{},1.3416,2.5017,68
+NEWS Mon-Wed inventories fixed,4,{},2.2666,1.5655,70
+NEWS Mon-Wed inventories fixed,5,{},2.1108,1.9221,71
+NEWS Mon+Thu+Fri fixed,1,{},8.6195,6.0453,69
+NEWS Mon+Thu+Fri fixed,2,{},8.0292,7.5578,65
+NEWS Mon+Thu+Fri fixed,3,{},6.8209,6.799,77
+NEWS Mon+Thu+Fri fixed,4,{},5.7662,0.4129,76
+NEWS Mon+Thu+Fri fixed,5,{},5.2364,1.275,69
+NEWS Mon+Thu+Fri gated,1,"{""L"": 12, ""thr"": 0}",9.9969,5.7611,63
+NEWS Mon+Thu+Fri gated,1,"{""L"": 12, ""thr"": 0.5}",10.3969,5.6715,57
+NEWS Mon+Thu+Fri gated,1,"{""L"": 12, ""thr"": 1}",10.7875,5.6191,52
+NEWS Mon+Thu+Fri gated,1,"{""L"": 12, ""thr"": 1.5}",10.809,5.7459,47
+NEWS Mon+Thu+Fri gated,1,"{""L"": 12, ""thr"": 2}",10.834,4.9115,40
+NEWS Mon+Thu+Fri gated,1,"{""L"": 20, ""thr"": 0}",10.2225,5.97,63
+NEWS Mon+Thu+Fri gated,1,"{""L"": 20, ""thr"": 0.5}",10.7418,5.8513,61
+NEWS Mon+Thu+Fri gated,1,"{""L"": 20, ""thr"": 1}",10.9163,5.7009,58
+NEWS Mon+Thu+Fri gated,1,"{""L"": 20, ""thr"": 1.5}",10.9773,5.6332,52
+NEWS Mon+Thu+Fri gated,1,"{""L"": 20, ""thr"": 2}",10.9022,5.0713,48
+NEWS Mon+Thu+Fri gated,1,"{""L"": 30, ""thr"": 0}",10.3578,6.2501,61
+NEWS Mon+Thu+Fri gated,1,"{""L"": 30, ""thr"": 0.5}",10.8284,6.3306,59
+NEWS Mon+Thu+Fri gated,1,"{""L"": 30, ""thr"": 1}",10.9773,5.9801,59
+NEWS Mon+Thu+Fri gated,1,"{""L"": 30, ""thr"": 1.5}",10.9773,5.6615,59
+NEWS Mon+Thu+Fri gated,1,"{""L"": 30, ""thr"": 2}",10.9022,5.3211,53
+NEWS Mon+Thu+Fri gated,2,"{""L"": 12, ""thr"": 0}",8.4346,7.3724,64
+NEWS Mon+Thu+Fri gated,2,"{""L"": 12, ""thr"": 0.5}",8.5833,7.6222,62
+NEWS Mon+Thu+Fri gated,2,"{""L"": 12, ""thr"": 1}",8.8045,7.4685,60
+NEWS Mon+Thu+Fri gated,2,"{""L"": 12, ""thr"": 1.5}",8.9535,7.0162,58
+NEWS Mon+Thu+Fri gated,2,"{""L"": 12, ""thr"": 2}",8.9785,7.7092,53
+NEWS Mon+Thu+Fri gated,2,"{""L"": 20, ""thr"": 0}",8.3472,7.5578,65
+NEWS Mon+Thu+Fri gated,2,"{""L"": 20, ""thr"": 0.5}",8.7306,7.3928,64
+NEWS Mon+Thu+Fri gated,2,"{""L"": 20, ""thr"": 1}",8.9347,6.7962,59
+NEWS Mon+Thu+Fri gated,2,"{""L"": 20, ""thr"": 1.5}",9.0851,6.9824,55
+NEWS Mon+Thu+Fri gated,2,"{""L"": 20, ""thr"": 2}",9.0208,7.3708,54
+NEWS Mon+Thu+Fri gated,2,"{""L"": 30, ""thr"": 0}",8.3915,7.5578,65
+NEWS Mon+Thu+Fri gated,2,"{""L"": 30, ""thr"": 0.5}",9.0209,7.5578,65
+NEWS Mon+Thu+Fri gated,2,"{""L"": 30, ""thr"": 1}",9.0838,7.5578,65
+NEWS Mon+Thu+Fri gated,2,"{""L"": 30, ""thr"": 1.5}",8.9939,7.53,61
+NEWS Mon+Thu+Fri gated,2,"{""L"": 30, ""thr"": 2}",9.004,6.8052,57
+NEWS Mon+Thu+Fri gated,3,"{""L"": 12, ""thr"": 0}",6.8349,6.799,77
+NEWS Mon+Thu+Fri gated,3,"{""L"": 12, ""thr"": 0.5}",7.3006,6.6889,76
+NEWS Mon+Thu+Fri gated,3,"{""L"": 12, ""thr"": 1}",7.4118,5.9824,69
+NEWS Mon+Thu+Fri gated,3,"{""L"": 12, ""thr"": 1.5}",7.402,5.7761,58
+NEWS Mon+Thu+Fri gated,3,"{""L"": 12, ""thr"": 2}",7.2306,5.9888,53
+NEWS Mon+Thu+Fri gated,3,"{""L"": 20, ""thr"": 0}",6.9696,6.799,77
+NEWS Mon+Thu+Fri gated,3,"{""L"": 20, ""thr"": 0.5}",7.3629,6.799,77
+NEWS Mon+Thu+Fri gated,3,"{""L"": 20, ""thr"": 1}",7.1929,6.5945,76
+NEWS Mon+Thu+Fri gated,3,"{""L"": 20, ""thr"": 1.5}",7.2523,5.8985,68
+NEWS Mon+Thu+Fri gated,3,"{""L"": 20, ""thr"": 2}",7.2585,6.4451,63
+NEWS Mon+Thu+Fri gated,3,"{""L"": 30, ""thr"": 0}",7.1506,6.799,77
+NEWS Mon+Thu+Fri gated,3,"{""L"": 30, ""thr"": 0.5}",7.4224,6.799,77
+NEWS Mon+Thu+Fri gated,3,"{""L"": 30, ""thr"": 1}",7.4619,6.592,76
+NEWS Mon+Thu+Fri gated,3,"{""L"": 30, ""thr"": 1.5}",7.3482,6.7235,71
+NEWS Mon+Thu+Fri gated,3,"{""L"": 30, ""thr"": 2}",7.1315,6.2949,66
+NEWS Mon+Thu+Fri gated,4,"{""L"": 12, ""thr"": 0}",5.6858,-0.0837,59
+NEWS Mon+Thu+Fri gated,4,"{""L"": 12, ""thr"": 0.5}",5.8065,-0.343,45
+NEWS Mon+Thu+Fri gated,4,"{""L"": 12, ""thr"": 1}",5.6807,0.7039,25
+NEWS Mon+Thu+Fri gated,4,"{""L"": 12, ""thr"": 1.5}",5.6396,-1.2741,4
+NEWS Mon+Thu+Fri gated,4,"{""L"": 12, ""thr"": 2}",5.5798,-0.9955,1
+NEWS Mon+Thu+Fri gated,4,"{""L"": 20, ""thr"": 0}",5.7892,0.4445,66
+NEWS Mon+Thu+Fri gated,4,"{""L"": 20, ""thr"": 0.5}",5.7192,0.3791,48
+NEWS Mon+Thu+Fri gated,4,"{""L"": 20, ""thr"": 1}",5.5437,1.2146,35
+NEWS Mon+Thu+Fri gated,4,"{""L"": 20, ""thr"": 1.5}",5.4844,0.7175,22
+NEWS Mon+Thu+Fri gated,4,"{""L"": 20, ""thr"": 2}",5.5545,1.2869,16
+NEWS Mon+Thu+Fri gated,4,"{""L"": 30, ""thr"": 0}",5.9329,0.2356,73
+NEWS Mon+Thu+Fri gated,4,"{""L"": 30, ""thr"": 0.5}",6.0097,-0.0446,60
+NEWS Mon+Thu+Fri gated,4,"{""L"": 30, ""thr"": 1}",5.8068,0.3936,45
+NEWS Mon+Thu+Fri gated,4,"{""L"": 30, ""thr"": 1.5}",5.6399,0.4143,34
+NEWS Mon+Thu+Fri gated,4,"{""L"": 30, ""thr"": 2}",5.3757,0.8337,31
+NEWS Mon+Thu+Fri gated,5,"{""L"": 12, ""thr"": 0}",5.1825,0.7377,54
+NEWS Mon+Thu+Fri gated,5,"{""L"": 12, ""thr"": 0.5}",5.2972,1.7278,45
+NEWS Mon+Thu+Fri gated,5,"{""L"": 12, ""thr"": 1}",5.2403,1.5305,36
+NEWS Mon+Thu+Fri gated,5,"{""L"": 12, ""thr"": 1.5}",4.8871,1.8486,28
+NEWS Mon+Thu+Fri gated,5,"{""L"": 12, ""thr"": 2}",5.3769,1.6511,20
+NEWS Mon+Thu+Fri gated,5,"{""L"": 20, ""thr"": 0}",5.3212,0.4832,55
+NEWS Mon+Thu+Fri gated,5,"{""L"": 20, ""thr"": 0.5}",5.2808,1.9096,44
+NEWS Mon+Thu+Fri gated,5,"{""L"": 20, ""thr"": 1}",5.1267,1.4029,35
+NEWS Mon+Thu+Fri gated,5,"{""L"": 20, ""thr"": 1.5}",5.0109,2.0356,28
+NEWS Mon+Thu+Fri gated,5,"{""L"": 20, ""thr"": 2}",5.392,1.7802,23
+NEWS Mon+Thu+Fri gated,5,"{""L"": 30, ""thr"": 0}",5.2547,1.0588,48
+NEWS Mon+Thu+Fri gated,5,"{""L"": 30, ""thr"": 0.5}",5.2502,1.5752,38
+NEWS Mon+Thu+Fri gated,5,"{""L"": 30, ""thr"": 1}",5.3076,2.4456,34
+NEWS Mon+Thu+Fri gated,5,"{""L"": 30, ""thr"": 1.5}",5.3199,2.1864,33
+NEWS Mon+Thu+Fri gated,5,"{""L"": 30, ""thr"": 2}",4.9585,1.1016,25
+NEWS adaptive selector,1,"{""L"": 20, ""thr"": 2.5, ""top"": 1}",7.6205,1.7714,46
+NEWS adaptive selector,1,"{""L"": 20, ""thr"": 3, ""top"": 1}",8.6925,2.2214,31
+NEWS adaptive selector,1,"{""L"": 20, ""thr"": 3.5, ""top"": 1}",8.7668,1.6455,26
+NEWS adaptive selector,1,"{""L"": 20, ""thr"": 4, ""top"": 1}",8.8146,2.1901,25
+NEWS adaptive selector,1,"{""L"": 30, ""thr"": 2.5, ""top"": 1}",8.8478,5.1055,53
+NEWS adaptive selector,1,"{""L"": 30, ""thr"": 3, ""top"": 1}",9.2593,4.6215,42
+NEWS adaptive selector,1,"{""L"": 30, ""thr"": 3.5, ""top"": 1}",9.2802,5.5821,35
+NEWS adaptive selector,1,"{""L"": 30, ""thr"": 4, ""top"": 1}",9.2802,5.1581,33
+NEWS adaptive selector,1,"{""L"": 40, ""thr"": 2.5, ""top"": 1}",8.3922,4.8469,71
+NEWS adaptive selector,1,"{""L"": 40, ""thr"": 3, ""top"": 1}",8.8308,5.5365,60
+NEWS adaptive selector,1,"{""L"": 40, ""thr"": 3.5, ""top"": 1}",8.8308,5.5711,46
+NEWS adaptive selector,1,"{""L"": 40, ""thr"": 4, ""top"": 1}",8.8308,5.1931,43
+NEWS adaptive selector,1,"{""L"": 60, ""thr"": 2.5, ""top"": 1}",6.3286,4.4574,76
+NEWS adaptive selector,1,"{""L"": 60, ""thr"": 3, ""top"": 1}",7.3228,5.1504,65
+NEWS adaptive selector,1,"{""L"": 60, ""thr"": 3.5, ""top"": 1}",7.3743,5.5466,53
+NEWS adaptive selector,1,"{""L"": 60, ""thr"": 4, ""top"": 1}",7.3743,5.5466,53
+NEWS adaptive selector,2,"{""L"": 20, ""thr"": 2.5, ""top"": 1}",6.4754,5.162,43
+NEWS adaptive selector,2,"{""L"": 20, ""thr"": 3, ""top"": 1}",7.5374,5.004,33
+NEWS adaptive selector,2,"{""L"": 20, ""thr"": 3.5, ""top"": 1}",7.4691,5.9218,27
+NEWS adaptive selector,2,"{""L"": 20, ""thr"": 4, ""top"": 1}",7.6868,5.3578,22
+NEWS adaptive selector,2,"{""L"": 30, ""thr"": 2.5, ""top"": 1}",8.4165,5.7758,57
+NEWS adaptive selector,2,"{""L"": 30, ""thr"": 3, ""top"": 1}",8.6587,5.9319,43
+NEWS adaptive selector,2,"{""L"": 30, ""thr"": 3.5, ""top"": 1}",9.0235,6.6138,28
+NEWS adaptive selector,2,"{""L"": 30, ""thr"": 4, ""top"": 1}",8.9422,6.4164,22
+NEWS adaptive selector,2,"{""L"": 40, ""thr"": 2.5, ""top"": 1}",8.4208,6.4495,68
+NEWS adaptive selector,2,"{""L"": 40, ""thr"": 3, ""top"": 1}",9.0628,6.5595,50
+NEWS adaptive selector,2,"{""L"": 40, ""thr"": 3.5, ""top"": 1}",9.1852,6.789,37
+NEWS adaptive selector,2,"{""L"": 40, ""thr"": 4, ""top"": 1}",9.0864,5.4874,20
+NEWS adaptive selector,2,"{""L"": 60, ""thr"": 2.5, ""top"": 1}",6.4748,7.2581,69
+NEWS adaptive selector,2,"{""L"": 60, ""thr"": 3, ""top"": 1}",7.4806,8.2954,56
+NEWS adaptive selector,2,"{""L"": 60, ""thr"": 3.5, ""top"": 1}",7.7188,8.3614,56
+NEWS adaptive selector,2,"{""L"": 60, ""thr"": 4, ""top"": 1}",7.7188,8.3614,56
+NEWS adaptive selector,3,"{""L"": 20, ""thr"": 2.5, ""top"": 1}",5.0996,3.1379,40
+NEWS adaptive selector,3,"{""L"": 20, ""thr"": 3, ""top"": 1}",5.6228,3.7691,28
+NEWS adaptive selector,3,"{""L"": 20, ""thr"": 3.5, ""top"": 1}",5.6903,3.0416,18
+NEWS adaptive selector,3,"{""L"": 20, ""thr"": 4, ""top"": 1}",5.7822,4.0019,17
+NEWS adaptive selector,3,"{""L"": 30, ""thr"": 2.5, ""top"": 1}",6.7603,3.1947,60
+NEWS adaptive selector,3,"{""L"": 30, ""thr"": 3, ""top"": 1}",6.6797,4.7175,44
+NEWS adaptive selector,3,"{""L"": 30, ""thr"": 3.5, ""top"": 1}",7.0641,5.6236,34
+NEWS adaptive selector,3,"{""L"": 30, ""thr"": 4, ""top"": 1}",6.8981,5.6236,34
+NEWS adaptive selector,3,"{""L"": 40, ""thr"": 2.5, ""top"": 1}",6.6629,4.6541,74
+NEWS adaptive selector,3,"{""L"": 40, ""thr"": 3, ""top"": 1}",7.0672,4.8837,54
+NEWS adaptive selector,3,"{""L"": 40, ""thr"": 3.5, ""top"": 1}",7.1397,5.2635,49
+NEWS adaptive selector,3,"{""L"": 40, ""thr"": 4, ""top"": 1}",6.5831,5.2429,46
+NEWS adaptive selector,3,"{""L"": 60, ""thr"": 2.5, ""top"": 1}",6.2673,5.2152,82
+NEWS adaptive selector,3,"{""L"": 60, ""thr"": 3, ""top"": 1}",7.244,6.3335,68
+NEWS adaptive selector,3,"{""L"": 60, ""thr"": 3.5, ""top"": 1}",7.5065,7.118,60
+NEWS adaptive selector,3,"{""L"": 60, ""thr"": 4, ""top"": 1}",7.5065,7.0826,54
+NEWS adaptive selector,4,"{""L"": 20, ""thr"": 2.5, ""top"": 1}",2.9921,1.0172,41
+NEWS adaptive selector,4,"{""L"": 20, ""thr"": 3, ""top"": 1}",3.3411,-0.3575,20
+NEWS adaptive selector,4,"{""L"": 20, ""thr"": 3.5, ""top"": 1}",3.1972,-1.8118,3
+NEWS adaptive selector,4,"{""L"": 20, ""thr"": 4, ""top"": 1}",3.4093,-1.8118,3
+NEWS adaptive selector,4,"{""L"": 30, ""thr"": 2.5, ""top"": 1}",4.558,-0.2108,49
+NEWS adaptive selector,4,"{""L"": 30, ""thr"": 3, ""top"": 1}",4.5587,-0.3395,37
+NEWS adaptive selector,4,"{""L"": 30, ""thr"": 3.5, ""top"": 1}",5.2208,0.3423,20
+NEWS adaptive selector,4,"{""L"": 30, ""thr"": 4, ""top"": 1}",5.0605,-0.3777,5
+NEWS adaptive selector,4,"{""L"": 40, ""thr"": 2.5, ""top"": 1}",4.7879,-1.6577,63
+NEWS adaptive selector,4,"{""L"": 40, ""thr"": 3, ""top"": 1}",5.0875,0.0346,53
+NEWS adaptive selector,4,"{""L"": 40, ""thr"": 3.5, ""top"": 1}",5.2391,0.4466,35
+NEWS adaptive selector,4,"{""L"": 40, ""thr"": 4, ""top"": 1}",4.5926,0.1347,17
+NEWS adaptive selector,4,"{""L"": 60, ""thr"": 2.5, ""top"": 1}",4.8645,-0.9762,73
+NEWS adaptive selector,4,"{""L"": 60, ""thr"": 3, ""top"": 1}",5.5252,-1.2458,53
+NEWS adaptive selector,4,"{""L"": 60, ""thr"": 3.5, ""top"": 1}",5.8566,0.0233,38
+NEWS adaptive selector,4,"{""L"": 60, ""thr"": 4, ""top"": 1}",5.8175,-0.0614,30
+NEWS adaptive selector,5,"{""L"": 20, ""thr"": 2.5, ""top"": 1}",3.3916,0.6273,18
+NEWS adaptive selector,5,"{""L"": 20, ""thr"": 3, ""top"": 1}",3.2086,1.7144,6
+NEWS adaptive selector,5,"{""L"": 20, ""thr"": 3.5, ""top"": 1}",3.5687,0.0,0
+NEWS adaptive selector,5,"{""L"": 20, ""thr"": 4, ""top"": 1}",3.5427,0.0,0
+NEWS adaptive selector,5,"{""L"": 30, ""thr"": 2.5, ""top"": 1}",3.4746,-1.4246,35
+NEWS adaptive selector,5,"{""L"": 30, ""thr"": 3, ""top"": 1}",3.9069,-0.6582,15
+NEWS adaptive selector,5,"{""L"": 30, ""thr"": 3.5, ""top"": 1}",4.6895,-0.5679,6
+NEWS adaptive selector,5,"{""L"": 30, ""thr"": 4, ""top"": 1}",4.7368,0.0,0
+NEWS adaptive selector,5,"{""L"": 40, ""thr"": 2.5, ""top"": 1}",3.8081,-1.6216,42
+NEWS adaptive selector,5,"{""L"": 40, ""thr"": 3, ""top"": 1}",4.2894,-0.4845,9
+NEWS adaptive selector,5,"{""L"": 40, ""thr"": 3.5, ""top"": 1}",4.6416,0.0,0
+NEWS adaptive selector,5,"{""L"": 40, ""thr"": 4, ""top"": 1}",4.0698,0.0,0
+NEWS adaptive selector,5,"{""L"": 60, ""thr"": 2.5, ""top"": 1}",4.469,-2.7331,34
+NEWS adaptive selector,5,"{""L"": 60, ""thr"": 3, ""top"": 1}",5.2914,-0.7762,10
+NEWS adaptive selector,5,"{""L"": 60, ""thr"": 3.5, ""top"": 1}",5.7595,0.0,0
+NEWS adaptive selector,5,"{""L"": 60, ""thr"": 4, ""top"": 1}",5.7415,0.0,0
+PRICE momentum,1,"{""k"": 1}",0.0769,-1.5454,83
+PRICE momentum,1,"{""k"": 2}",0.0029,-1.2766,58
+PRICE momentum,1,"{""k"": 5}",0.0371,-0.5389,35
+PRICE momentum,1,"{""k"": 10}",-1.5158,-2.6396,38
+PRICE momentum,1,"{""k"": 20}",-0.6021,-2.7493,36
+PRICE momentum,1,"{""k"": 60}",-0.5766,-2.6653,15
+PRICE momentum,1,"{""k"": 120}",-0.4867,-1.4962,13
+PRICE momentum,2,"{""k"": 1}",-0.6661,1.6456,79
+PRICE momentum,2,"{""k"": 2}",-0.5156,1.9827,51
+PRICE momentum,2,"{""k"": 5}",-0.1354,-0.1203,27
+PRICE momentum,2,"{""k"": 10}",-1.6616,2.4663,16
+PRICE momentum,2,"{""k"": 20}",-1.4211,-0.4213,14
+PRICE momentum,2,"{""k"": 60}",-1.4926,0.6713,13
+PRICE momentum,2,"{""k"": 120}",-1.1446,-0.5988,10
+PRICE momentum,3,"{""k"": 1}",-0.0583,-2.2304,95
+PRICE momentum,3,"{""k"": 2}",0.2332,0.0833,59
+PRICE momentum,3,"{""k"": 5}",0.0921,-2.2355,50
+PRICE momentum,3,"{""k"": 10}",-0.4201,-1.1518,32
+PRICE momentum,3,"{""k"": 20}",-1.629,-0.0598,21
+PRICE momentum,3,"{""k"": 60}",-1.3531,2.5655,3
+PRICE momentum,3,"{""k"": 120}",-1.5244,2.3865,1
+PRICE momentum,4,"{""k"": 1}",-0.7956,-2.5277,98
+PRICE momentum,4,"{""k"": 2}",0.06,-0.6229,52
+PRICE momentum,4,"{""k"": 5}",-0.8588,-0.3065,30
+PRICE momentum,4,"{""k"": 10}",-0.6934,-0.7673,22
+PRICE momentum,4,"{""k"": 20}",-1.3402,-2.1796,30
+PRICE momentum,4,"{""k"": 60}",-0.375,0.1313,10
+PRICE momentum,4,"{""k"": 120}",-0.4253,-0.141,10
+PRICE momentum,5,"{""k"": 1}",-0.923,1.4543,84
+PRICE momentum,5,"{""k"": 2}",0.6399,-1.3882,65
+PRICE momentum,5,"{""k"": 5}",-0.8693,1.3229,34
+PRICE momentum,5,"{""k"": 10}",0.405,0.3487,23
+PRICE momentum,5,"{""k"": 20}",-1.0207,0.0103,14
+PRICE momentum,5,"{""k"": 60}",1.0151,-2.3006,19
+PRICE momentum,5,"{""k"": 120}",0.3233,-0.0663,10
+PRICE reversal,1,"{""k"": 1}",-0.823,1.1578,83
+PRICE reversal,1,"{""k"": 2}",-0.5175,0.9799,58
+PRICE reversal,1,"{""k"": 5}",-0.3259,0.4993,35
+PRICE reversal,1,"{""k"": 10}",1.512,2.769,38
+PRICE reversal,1,"{""k"": 20}",0.477,2.3614,36
+PRICE reversal,1,"{""k"": 60}",0.5814,2.469,15
+PRICE reversal,1,"{""k"": 120}",0.4637,1.7355,13
+PRICE reversal,2,"{""k"": 1}",0.0338,-2.1115,79
+PRICE reversal,2,"{""k"": 2}",0.1084,-2.2275,51
+PRICE reversal,2,"{""k"": 5}",-0.0227,-0.1286,27
+PRICE reversal,2,"{""k"": 10}",1.5546,-2.3479,16
+PRICE reversal,2,"{""k"": 20}",1.116,0.3183,14
+PRICE reversal,2,"{""k"": 60}",1.3708,-0.5863,13
+PRICE reversal,2,"{""k"": 120}",1.2002,0.5943,10
+PRICE reversal,3,"{""k"": 1}",-0.5297,1.6076,95
+PRICE reversal,3,"{""k"": 2}",-0.5775,-0.407,59
+PRICE reversal,3,"{""k"": 5}",-0.2416,2.0092,50
+PRICE reversal,3,"{""k"": 10}",0.3294,1.2075,32
+PRICE reversal,3,"{""k"": 20}",1.4375,0.0548,21
+PRICE reversal,3,"{""k"": 60}",1.3672,-2.414,3
+PRICE reversal,3,"{""k"": 120}",1.7322,-2.2495,1
+PRICE reversal,4,"{""k"": 1}",0.2257,2.2158,98
+PRICE reversal,4,"{""k"": 2}",-0.4245,0.5147,52
+PRICE reversal,4,"{""k"": 5}",0.6115,0.3302,30
+PRICE reversal,4,"{""k"": 10}",0.6574,0.8242,22
+PRICE reversal,4,"{""k"": 20}",1.2249,2.1736,30
+PRICE reversal,4,"{""k"": 60}",0.473,-0.0129,10
+PRICE reversal,4,"{""k"": 120}",0.464,0.2882,10
+PRICE reversal,5,"{""k"": 1}",0.3953,-1.886,84
+PRICE reversal,5,"{""k"": 2}",-0.7557,1.1935,65
+PRICE reversal,5,"{""k"": 5}",0.6255,-1.4894,34
+PRICE reversal,5,"{""k"": 10}",-0.226,-0.3808,23
+PRICE reversal,5,"{""k"": 20}",0.7525,0.0862,14
+PRICE reversal,5,"{""k"": 60}",-0.913,2.4114,19
+PRICE reversal,5,"{""k"": 120}",-0.3352,0.1916,10
+PRICE breakout,1,"{""k"": 10}",-0.8267,-2.3266,17
+PRICE breakout,1,"{""k"": 20}",-0.4508,-1.9929,10
+PRICE breakout,1,"{""k"": 40}",-0.5415,-1.5417,5
+PRICE breakout,1,"{""k"": 80}",-0.5764,-1.2791,3
+PRICE breakout,2,"{""k"": 10}",-1.2541,1.8878,8
+PRICE breakout,2,"{""k"": 20}",-1.1293,0.3473,6
+PRICE breakout,2,"{""k"": 40}",-0.3698,0.9066,3
+PRICE breakout,2,"{""k"": 80}",-0.997,-0.5576,3
+PRICE breakout,3,"{""k"": 10}",-0.3027,-1.0567,13
+PRICE breakout,3,"{""k"": 20}",-1.0979,0.2421,7
+PRICE breakout,3,"{""k"": 40}",-0.3915,1.4321,3
+PRICE breakout,3,"{""k"": 80}",-1.0586,2.3865,1
+PRICE breakout,4,"{""k"": 10}",-0.7629,-0.1478,12
+PRICE breakout,4,"{""k"": 20}",-0.7031,-0.6626,6
+PRICE breakout,4,"{""k"": 40}",-0.1016,-0.9044,4
+PRICE breakout,4,"{""k"": 80}",-0.3855,-0.085,2
+PRICE breakout,5,"{""k"": 10}",0.392,-0.7519,13
+PRICE breakout,5,"{""k"": 20}",-0.0352,-0.1011,6
+PRICE breakout,5,"{""k"": 40}",0.4807,-2.0505,6
+PRICE breakout,5,"{""k"": 80}",0.4002,-2.3907,4
+PRICE intraday trend,1,"{""k"": 1}",2.2525,3.2957,167
+PRICE intraday trend,1,"{""k"": 2}",3.0944,2.629,169
+PRICE intraday trend,1,"{""k"": 3}",2.6348,1.4976,168
+PRICE intraday trend,1,"{""k"": 4}",2.2958,2.042,169
+PRICE intraday trend,1,"{""k"": 5}",2.2397,1.9491,167
+PRICE intraday trend,1,"{""k"": 6}",2.478,1.067,170
+PRICE intraday trend,1,"{""k"": 7}",2.1395,2.5825,170
+PRICE intraday trend,1,"{""k"": 8}",0.968,1.232,170
+PRICE intraday trend,2,"{""k"": 1}",2.915,-1.4331,167
+PRICE intraday trend,2,"{""k"": 2}",2.8414,1.1761,167
+PRICE intraday trend,2,"{""k"": 3}",2.0743,2.3207,169
+PRICE intraday trend,2,"{""k"": 4}",2.0092,1.9522,167
+PRICE intraday trend,2,"{""k"": 5}",2.4696,0.6096,170
+PRICE intraday trend,2,"{""k"": 6}",2.0805,1.8609,170
+PRICE intraday trend,2,"{""k"": 7}",2.0346,2.1786,168
+PRICE intraday trend,2,"{""k"": 8}",0.8926,0.5051,170
+PRICE intraday trend,3,"{""k"": 1}",2.1937,-0.0996,166
+PRICE intraday trend,3,"{""k"": 2}",2.704,0.9781,164
+PRICE intraday trend,3,"{""k"": 3}",2.0381,1.8199,168
+PRICE intraday trend,3,"{""k"": 4}",2.2785,0.5556,167
+PRICE intraday trend,3,"{""k"": 5}",1.7495,-0.4427,169
+PRICE intraday trend,3,"{""k"": 6}",1.7665,0.0396,169
+PRICE intraday trend,3,"{""k"": 7}",2.4493,0.6013,165
+PRICE intraday trend,3,"{""k"": 8}",0.9164,0.2905,169
+PRICE intraday trend,4,"{""k"": 1}",1.0823,0.4784,166
+PRICE intraday trend,4,"{""k"": 2}",1.7465,-0.3456,168
+PRICE intraday trend,4,"{""k"": 3}",1.6991,0.0109,168
+PRICE intraday trend,4,"{""k"": 4}",1.6057,-1.6745,169
+PRICE intraday trend,4,"{""k"": 5}",0.8992,-2.4096,167
+PRICE intraday trend,4,"{""k"": 6}",1.09,-1.3615,165
+PRICE intraday trend,4,"{""k"": 7}",1.9681,-1.6829,168
+PRICE intraday trend,4,"{""k"": 8}",0.7541,-1.829,169
+PRICE intraday trend,5,"{""k"": 1}",-0.3986,0.761,165
+PRICE intraday trend,5,"{""k"": 2}",0.6336,-2.0165,167
+PRICE intraday trend,5,"{""k"": 3}",1.4909,-2.1962,167
+PRICE intraday trend,5,"{""k"": 4}",0.462,-0.6996,167
+PRICE intraday trend,5,"{""k"": 5}",-0.686,-0.9881,168
+PRICE intraday trend,5,"{""k"": 6}",0.3783,-2.333,170
+PRICE intraday trend,5,"{""k"": 7}",0.5822,0.1122,168
+PRICE intraday trend,5,"{""k"": 8}",-0.3086,-1.5496,166
+PRICE high-volume reversal,1,"{""q"": 1.1}",0.2898,0.1659,32
+PRICE high-volume reversal,1,"{""q"": 1.2}",0.0031,1.4042,26
+PRICE high-volume reversal,1,"{""q"": 1.3}",0.5507,-0.131,17
+PRICE high-volume reversal,1,"{""q"": 1.4}",0.3147,0.6312,9
+PRICE high-volume reversal,2,"{""q"": 1.1}",0.1271,0.0633,54
+PRICE high-volume reversal,2,"{""q"": 1.2}",0.3898,1.1537,29
+PRICE high-volume reversal,2,"{""q"": 1.3}",-0.0484,1.3692,17
+PRICE high-volume reversal,2,"{""q"": 1.4}",0.3755,-0.2788,7
+PRICE high-volume reversal,3,"{""q"": 1.1}",0.155,-0.4923,45
+PRICE high-volume reversal,3,"{""q"": 1.2}",1.0754,0.3459,33
+PRICE high-volume reversal,3,"{""q"": 1.3}",0.3228,0.4869,16
+PRICE high-volume reversal,3,"{""q"": 1.4}",0.3271,-1.2103,8
+PRICE high-volume reversal,4,"{""q"": 1.1}",-0.0363,4.0063,56
+PRICE high-volume reversal,4,"{""q"": 1.2}",1.0477,4.1346,30
+PRICE high-volume reversal,4,"{""q"": 1.3}",0.478,2.6807,21
+PRICE high-volume reversal,4,"{""q"": 1.4}",-0.0673,3.2878,10
+PRICE high-volume reversal,5,"{""q"": 1.1}",1.1464,0.1248,46
+PRICE high-volume reversal,5,"{""q"": 1.2}",1.8034,0.5585,32
+PRICE high-volume reversal,5,"{""q"": 1.3}",1.5807,2.6728,17
+PRICE high-volume reversal,5,"{""q"": 1.4}",0.8298,1.5552,9
+PRICE gated alternation,1,"{""L"": 20, ""thr"": 0.5}",-2.2186,1.2347,48
+PRICE gated alternation,1,"{""L"": 20, ""thr"": 1}",-2.2268,0.4318,29
+PRICE gated alternation,1,"{""L"": 20, ""thr"": 1.5}",-1.5306,-2.2755,14
+PRICE gated alternation,1,"{""L"": 40, ""thr"": 0.5}",-0.2229,1.746,42
+PRICE gated alternation,1,"{""L"": 40, ""thr"": 1}",-0.168,0.7394,36
+PRICE gated alternation,1,"{""L"": 40, ""thr"": 1.5}",-0.6195,-1.7807,21
+PRICE gated alternation,1,"{""L"": 60, ""thr"": 0.5}",-1.2118,1.1609,47
+PRICE gated alternation,1,"{""L"": 60, ""thr"": 1}",-1.4866,0.8875,33
+PRICE gated alternation,1,"{""L"": 60, ""thr"": 1.5}",-0.1426,0.3842,21
+PRICE gated alternation,2,"{""L"": 20, ""thr"": 0.5}",-0.4384,-2.5292,16
+PRICE gated alternation,2,"{""L"": 20, ""thr"": 1}",-0.2698,-1.5869,8
+PRICE gated alternation,2,"{""L"": 20, ""thr"": 1.5}",-1.664,-1.8202,2
+PRICE gated alternation,2,"{""L"": 40, ""thr"": 0.5}",0.5677,-3.3489,4
+PRICE gated alternation,2,"{""L"": 40, ""thr"": 1}",0.1988,0.0,0
+PRICE gated alternation,2,"{""L"": 40, ""thr"": 1.5}",-1.1671,0.0,0
+PRICE gated alternation,2,"{""L"": 60, ""thr"": 0.5}",0.0395,-2.3432,6
+PRICE gated alternation,2,"{""L"": 60, ""thr"": 1}",-0.0908,0.0,0
+PRICE gated alternation,2,"{""L"": 60, ""thr"": 1.5}",0.1476,0.0,0
+PRICE gated alternation,3,"{""L"": 20, ""thr"": 0.5}",-0.1707,-0.0412,47
+PRICE gated alternation,3,"{""L"": 20, ""thr"": 1}",-0.2175,-2.1818,19
+PRICE gated alternation,3,"{""L"": 20, ""thr"": 1.5}",-1.816,-1.2814,10
+PRICE gated alternation,3,"{""L"": 40, ""thr"": 0.5}",0.5324,-0.7449,53
+PRICE gated alternation,3,"{""L"": 40, ""thr"": 1}",0.4508,-0.2861,31
+PRICE gated alternation,3,"{""L"": 40, ""thr"": 1.5}",-1.1536,-1.0632,15
+PRICE gated alternation,3,"{""L"": 60, ""thr"": 0.5}",0.046,1.0249,63
+PRICE gated alternation,3,"{""L"": 60, ""thr"": 1}",0.1461,-0.8827,31
+PRICE gated alternation,3,"{""L"": 60, ""thr"": 1.5}",0.1476,0.1941,12
+PRICE gated alternation,4,"{""L"": 20, ""thr"": 0.5}",0.1446,3.0254,78
+PRICE gated alternation,4,"{""L"": 20, ""thr"": 1}",-0.526,2.2095,60
+PRICE gated alternation,4,"{""L"": 20, ""thr"": 1.5}",-1.6671,1.1069,36
+PRICE gated alternation,4,"{""L"": 40, ""thr"": 0.5}",0.3275,1.3703,73
+PRICE gated alternation,4,"{""L"": 40, ""thr"": 1}",0.3423,0.8945,63
+PRICE gated alternation,4,"{""L"": 40, ""thr"": 1.5}",-1.1831,1.0699,40
+PRICE gated alternation,4,"{""L"": 60, ""thr"": 0.5}",0.624,2.5213,86
+PRICE gated alternation,4,"{""L"": 60, ""thr"": 1}",0.2849,1.7488,60
+PRICE gated alternation,4,"{""L"": 60, ""thr"": 1.5}",0.2396,1.6039,44
+PRICE gated alternation,5,"{""L"": 20, ""thr"": 0.5}",0.6986,-2.3779,4
+PRICE gated alternation,5,"{""L"": 20, ""thr"": 1}",0.1675,0.0,0
+PRICE gated alternation,5,"{""L"": 20, ""thr"": 1.5}",-0.0115,0.0,0
+PRICE gated alternation,5,"{""L"": 40, ""thr"": 0.5}",-0.0747,-3.678,2
+PRICE gated alternation,5,"{""L"": 40, ""thr"": 1}",0.3449,0.0,0
+PRICE gated alternation,5,"{""L"": 40, ""thr"": 1.5}",0.3031,0.0,0
+PRICE gated alternation,5,"{""L"": 60, ""thr"": 0.5}",1.1023,-0.7057,8
+PRICE gated alternation,5,"{""L"": 60, ""thr"": 1}",0.5119,0.0,0
+PRICE gated alternation,5,"{""L"": 60, ""thr"": 1.5}",0.9049,0.0,0
+PRICE vol-target momentum,1,"{""k"": 5, ""tgt"": 80}",-0.3654,-0.5593,35
+PRICE vol-target momentum,1,"{""k"": 5, ""tgt"": 120}",-0.2384,-0.5353,35
+PRICE vol-target momentum,1,"{""k"": 20, ""tgt"": 80}",-0.9416,-2.6267,36
+PRICE vol-target momentum,1,"{""k"": 20, ""tgt"": 120}",-0.865,-2.7173,36
+PRICE vol-target momentum,1,"{""k"": 60, ""tgt"": 80}",-0.7103,-2.9651,15
+PRICE vol-target momentum,1,"{""k"": 60, ""tgt"": 120}",-0.6484,-2.7646,15
+PRICE vol-target momentum,2,"{""k"": 5, ""tgt"": 80}",-0.3589,-0.055,27
+PRICE vol-target momentum,2,"{""k"": 5, ""tgt"": 120}",-0.2631,-0.1546,27
+PRICE vol-target momentum,2,"{""k"": 20, ""tgt"": 80}",-1.482,-0.099,14
+PRICE vol-target momentum,2,"{""k"": 20, ""tgt"": 120}",-1.4522,-0.173,14
+PRICE vol-target momentum,2,"{""k"": 60, ""tgt"": 80}",-1.3161,0.8813,13
+PRICE vol-target momentum,2,"{""k"": 60, ""tgt"": 120}",-1.2735,0.8695,13
+PRICE vol-target momentum,3,"{""k"": 5, ""tgt"": 80}",-0.0856,-2.3596,50
+PRICE vol-target momentum,3,"{""k"": 5, ""tgt"": 120}",0.0226,-2.3967,50
+PRICE vol-target momentum,3,"{""k"": 20, ""tgt"": 80}",-1.4759,-0.6312,21
+PRICE vol-target momentum,3,"{""k"": 20, ""tgt"": 120}",-1.5648,-0.4624,21
+PRICE vol-target momentum,3,"{""k"": 60, ""tgt"": 80}",-1.1289,2.0023,3
+PRICE vol-target momentum,3,"{""k"": 60, ""tgt"": 120}",-1.0925,2.2909,3
+PRICE vol-target momentum,4,"{""k"": 5, ""tgt"": 80}",-1.038,-0.4917,30
+PRICE vol-target momentum,4,"{""k"": 5, ""tgt"": 120}",-1.0206,-0.4124,30
+PRICE vol-target momentum,4,"{""k"": 20, ""tgt"": 80}",-1.0933,-2.2768,30
+PRICE vol-target momentum,4,"{""k"": 20, ""tgt"": 120}",-1.1812,-2.3863,30
+PRICE vol-target momentum,4,"{""k"": 60, ""tgt"": 80}",0.0489,0.1644,10
+PRICE vol-target momentum,4,"{""k"": 60, ""tgt"": 120}",0.131,0.0838,10
+PRICE vol-target momentum,5,"{""k"": 5, ""tgt"": 80}",-0.9816,1.2481,34
+PRICE vol-target momentum,5,"{""k"": 5, ""tgt"": 120}",-0.9515,1.2778,34
+PRICE vol-target momentum,5,"{""k"": 20, ""tgt"": 80}",-1.0384,-0.1376,14
+PRICE vol-target momentum,5,"{""k"": 20, ""tgt"": 120}",-1.0537,-0.0679,14
+PRICE vol-target momentum,5,"{""k"": 60, ""tgt"": 80}",0.9809,-2.4086,19
+PRICE vol-target momentum,5,"{""k"": 60, ""tgt"": 120}",1.0893,-2.3265,19
+HYBRID gated news + vol target,1,"{""L"": 12, ""thr"": 0.5, ""tgt"": 80}",10.6374,6.7271,57
+HYBRID gated news + vol target,1,"{""L"": 12, ""thr"": 0.5, ""tgt"": 120}",10.4362,6.4953,57
+HYBRID gated news + vol target,1,"{""L"": 12, ""thr"": 1, ""tgt"": 80}",11.0205,6.8673,52
+HYBRID gated news + vol target,1,"{""L"": 12, ""thr"": 1, ""tgt"": 120}",10.8441,6.615,52
+HYBRID gated news + vol target,1,"{""L"": 12, ""thr"": 1.5, ""tgt"": 80}",11.0574,6.8152,47
+HYBRID gated news + vol target,1,"{""L"": 12, ""thr"": 1.5, ""tgt"": 120}",10.867,6.5987,47
+HYBRID gated news + vol target,1,"{""L"": 20, ""thr"": 0.5, ""tgt"": 80}",10.9553,6.9472,61
+HYBRID gated news + vol target,1,"{""L"": 20, ""thr"": 0.5, ""tgt"": 120}",10.7964,6.8244,61
+HYBRID gated news + vol target,1,"{""L"": 20, ""thr"": 1, ""tgt"": 80}",11.219,6.8952,58
+HYBRID gated news + vol target,1,"{""L"": 20, ""thr"": 1, ""tgt"": 120}",10.979,6.6376,58
+HYBRID gated news + vol target,1,"{""L"": 20, ""thr"": 1.5, ""tgt"": 80}",11.3016,6.8499,52
+HYBRID gated news + vol target,1,"{""L"": 20, ""thr"": 1.5, ""tgt"": 120}",11.0422,6.6108,52
+HYBRID gated news + vol target,1,"{""L"": 30, ""thr"": 0.5, ""tgt"": 80}",11.108,7.4822,59
+HYBRID gated news + vol target,1,"{""L"": 30, ""thr"": 0.5, ""tgt"": 120}",10.8869,7.1972,59
+HYBRID gated news + vol target,1,"{""L"": 30, ""thr"": 1, ""tgt"": 80}",11.3016,7.2203,59
+HYBRID gated news + vol target,1,"{""L"": 30, ""thr"": 1, ""tgt"": 120}",11.0422,6.9858,59
+HYBRID gated news + vol target,1,"{""L"": 30, ""thr"": 1.5, ""tgt"": 80}",11.3016,7.0,59
+HYBRID gated news + vol target,1,"{""L"": 30, ""thr"": 1.5, ""tgt"": 120}",11.0422,6.7828,59
+HYBRID gated news + vol target,2,"{""L"": 12, ""thr"": 0.5, ""tgt"": 80}",8.8672,8.4656,62
+HYBRID gated news + vol target,2,"{""L"": 12, ""thr"": 0.5, ""tgt"": 120}",8.6098,8.367,62
+HYBRID gated news + vol target,2,"{""L"": 12, ""thr"": 1, ""tgt"": 80}",9.1149,8.3684,60
+HYBRID gated news + vol target,2,"{""L"": 12, ""thr"": 1, ""tgt"": 120}",8.8494,8.2732,60
+HYBRID gated news + vol target,2,"{""L"": 12, ""thr"": 1.5, ""tgt"": 80}",9.1836,8.0007,58
+HYBRID gated news + vol target,2,"{""L"": 12, ""thr"": 1.5, ""tgt"": 120}",9.0037,7.839,58
+HYBRID gated news + vol target,2,"{""L"": 20, ""thr"": 0.5, ""tgt"": 80}",9.0074,8.0559,64
+HYBRID gated news + vol target,2,"{""L"": 20, ""thr"": 0.5, ""tgt"": 120}",8.7648,7.9745,64
+HYBRID gated news + vol target,2,"{""L"": 20, ""thr"": 1, ""tgt"": 80}",9.2195,7.6547,59
+HYBRID gated news + vol target,2,"{""L"": 20, ""thr"": 1, ""tgt"": 120}",8.9737,7.5267,59
+HYBRID gated news + vol target,2,"{""L"": 20, ""thr"": 1.5, ""tgt"": 80}",9.3652,7.857,55
+HYBRID gated news + vol target,2,"{""L"": 20, ""thr"": 1.5, ""tgt"": 120}",9.1341,7.6628,55
+HYBRID gated news + vol target,2,"{""L"": 30, ""thr"": 0.5, ""tgt"": 80}",9.3039,8.274,65
+HYBRID gated news + vol target,2,"{""L"": 30, ""thr"": 0.5, ""tgt"": 120}",9.0504,8.1688,65
+HYBRID gated news + vol target,2,"{""L"": 30, ""thr"": 1, ""tgt"": 80}",9.3514,8.274,65
+HYBRID gated news + vol target,2,"{""L"": 30, ""thr"": 1, ""tgt"": 120}",9.114,8.1688,65
+HYBRID gated news + vol target,2,"{""L"": 30, ""thr"": 1.5, ""tgt"": 80}",9.283,8.3762,61
+HYBRID gated news + vol target,2,"{""L"": 30, ""thr"": 1.5, ""tgt"": 120}",9.0362,8.2268,61
+HYBRID gated news + vol target,3,"{""L"": 12, ""thr"": 0.5, ""tgt"": 80}",8.1148,6.879,76
+HYBRID gated news + vol target,3,"{""L"": 12, ""thr"": 0.5, ""tgt"": 120}",7.7021,6.5265,76
+HYBRID gated news + vol target,3,"{""L"": 12, ""thr"": 1, ""tgt"": 80}",8.1797,5.9816,69
+HYBRID gated news + vol target,3,"{""L"": 12, ""thr"": 1, ""tgt"": 120}",7.7576,5.7963,69
+HYBRID gated news + vol target,3,"{""L"": 12, ""thr"": 1.5, ""tgt"": 80}",8.0345,5.8554,58
+HYBRID gated news + vol target,3,"{""L"": 12, ""thr"": 1.5, ""tgt"": 120}",7.6858,5.63,58
+HYBRID gated news + vol target,3,"{""L"": 20, ""thr"": 0.5, ""tgt"": 80}",8.1171,6.9849,77
+HYBRID gated news + vol target,3,"{""L"": 20, ""thr"": 0.5, ""tgt"": 120}",7.6811,6.6406,77
+HYBRID gated news + vol target,3,"{""L"": 20, ""thr"": 1, ""tgt"": 80}",7.9142,6.7666,76
+HYBRID gated news + vol target,3,"{""L"": 20, ""thr"": 1, ""tgt"": 120}",7.4987,6.4291,76
+HYBRID gated news + vol target,3,"{""L"": 20, ""thr"": 1.5, ""tgt"": 80}",7.9633,6.0086,68
+HYBRID gated news + vol target,3,"{""L"": 20, ""thr"": 1.5, ""tgt"": 120}",7.576,5.7482,68
+HYBRID gated news + vol target,3,"{""L"": 30, ""thr"": 0.5, ""tgt"": 80}",8.2533,6.9849,77
+HYBRID gated news + vol target,3,"{""L"": 30, ""thr"": 0.5, ""tgt"": 120}",7.8276,6.6406,77
+HYBRID gated news + vol target,3,"{""L"": 30, ""thr"": 1, ""tgt"": 80}",8.2328,6.7978,76
+HYBRID gated news + vol target,3,"{""L"": 30, ""thr"": 1, ""tgt"": 120}",7.7986,6.4648,76
+HYBRID gated news + vol target,3,"{""L"": 30, ""thr"": 1.5, ""tgt"": 80}",8.1831,6.8027,71
+HYBRID gated news + vol target,3,"{""L"": 30, ""thr"": 1.5, ""tgt"": 120}",7.7064,6.5891,71
+HYBRID gated news + vol target,4,"{""L"": 12, ""thr"": 0.5, ""tgt"": 80}",7.2812,-0.343,45
+HYBRID gated news + vol target,4,"{""L"": 12, ""thr"": 0.5, ""tgt"": 120}",6.7578,-0.4387,45
+HYBRID gated news + vol target,4,"{""L"": 12, ""thr"": 1, ""tgt"": 80}",7.0964,0.5043,25
+HYBRID gated news + vol target,4,"{""L"": 12, ""thr"": 1, ""tgt"": 120}",6.6446,0.6009,25
+HYBRID gated news + vol target,4,"{""L"": 12, ""thr"": 1.5, ""tgt"": 80}",6.8765,-1.2745,4
+HYBRID gated news + vol target,4,"{""L"": 12, ""thr"": 1.5, ""tgt"": 120}",6.4554,-1.272,4
+HYBRID gated news + vol target,4,"{""L"": 20, ""thr"": 0.5, ""tgt"": 80}",7.2115,0.4976,48
+HYBRID gated news + vol target,4,"{""L"": 20, ""thr"": 0.5, ""tgt"": 120}",6.7406,0.3265,48
+HYBRID gated news + vol target,4,"{""L"": 20, ""thr"": 1, ""tgt"": 80}",7.0311,1.3143,35
+HYBRID gated news + vol target,4,"{""L"": 20, ""thr"": 1, ""tgt"": 120}",6.5044,1.1588,35
+HYBRID gated news + vol target,4,"{""L"": 20, ""thr"": 1.5, ""tgt"": 80}",6.8553,0.6534,22
+HYBRID gated news + vol target,4,"{""L"": 20, ""thr"": 1.5, ""tgt"": 120}",6.4196,0.7015,22
+HYBRID gated news + vol target,4,"{""L"": 30, ""thr"": 0.5, ""tgt"": 80}",7.4629,0.0192,60
+HYBRID gated news + vol target,4,"{""L"": 30, ""thr"": 0.5, ""tgt"": 120}",6.9451,-0.1494,60
+HYBRID gated news + vol target,4,"{""L"": 30, ""thr"": 1, ""tgt"": 80}",7.3193,0.4054,45
+HYBRID gated news + vol target,4,"{""L"": 30, ""thr"": 1, ""tgt"": 120}",6.828,0.3285,45
+HYBRID gated news + vol target,4,"{""L"": 30, ""thr"": 1.5, ""tgt"": 80}",7.2979,0.3757,34
+HYBRID gated news + vol target,4,"{""L"": 30, ""thr"": 1.5, ""tgt"": 120}",6.7446,0.3261,34
+HYBRID gated news + vol target,5,"{""L"": 12, ""thr"": 0.5, ""tgt"": 80}",5.547,1.4881,45
+HYBRID gated news + vol target,5,"{""L"": 12, ""thr"": 0.5, ""tgt"": 120}",5.7231,1.6066,45
+HYBRID gated news + vol target,5,"{""L"": 12, ""thr"": 1, ""tgt"": 80}",5.6029,1.3156,36
+HYBRID gated news + vol target,5,"{""L"": 12, ""thr"": 1, ""tgt"": 120}",5.7247,1.3866,36
+HYBRID gated news + vol target,5,"{""L"": 12, ""thr"": 1.5, ""tgt"": 80}",5.4012,1.691,28
+HYBRID gated news + vol target,5,"{""L"": 12, ""thr"": 1.5, ""tgt"": 120}",5.4081,1.722,28
+HYBRID gated news + vol target,5,"{""L"": 20, ""thr"": 0.5, ""tgt"": 80}",5.5401,1.8041,44
+HYBRID gated news + vol target,5,"{""L"": 20, ""thr"": 0.5, ""tgt"": 120}",5.6535,1.836,44
+HYBRID gated news + vol target,5,"{""L"": 20, ""thr"": 1, ""tgt"": 80}",5.5671,1.3074,35
+HYBRID gated news + vol target,5,"{""L"": 20, ""thr"": 1, ""tgt"": 120}",5.6252,1.2995,35
+HYBRID gated news + vol target,5,"{""L"": 20, ""thr"": 1.5, ""tgt"": 80}",5.3668,1.9404,28
+HYBRID gated news + vol target,5,"{""L"": 20, ""thr"": 1.5, ""tgt"": 120}",5.4345,1.9272,28
+HYBRID gated news + vol target,5,"{""L"": 30, ""thr"": 0.5, ""tgt"": 80}",5.4301,1.5942,38
+HYBRID gated news + vol target,5,"{""L"": 30, ""thr"": 0.5, ""tgt"": 120}",5.598,1.4724,38
+HYBRID gated news + vol target,5,"{""L"": 30, ""thr"": 1, ""tgt"": 80}",5.5884,2.3377,34
+HYBRID gated news + vol target,5,"{""L"": 30, ""thr"": 1, ""tgt"": 120}",5.6887,2.3302,34
+HYBRID gated news + vol target,5,"{""L"": 30, ""thr"": 1.5, ""tgt"": 80}",5.7474,2.1114,33
+HYBRID gated news + vol target,5,"{""L"": 30, ""thr"": 1.5, ""tgt"": 120}",5.7786,2.0859,33
+HYBRID gated news + intraday Thu/Fri,1,"{""L"": 20, ""thr"": 0.5, ""k"": 3}",10.4746,5.8513,61
+HYBRID gated news + intraday Thu/Fri,1,"{""L"": 20, ""thr"": 0.5, ""k"": 4}",10.4729,5.8513,61
+HYBRID gated news + intraday Thu/Fri,1,"{""L"": 20, ""thr"": 1, ""k"": 3}",10.6366,5.6698,59
+HYBRID gated news + intraday Thu/Fri,1,"{""L"": 20, ""thr"": 1, ""k"": 4}",10.6355,5.7637,59
+HYBRID gated news + intraday Thu/Fri,2,"{""L"": 20, ""thr"": 0.5, ""k"": 3}",8.7306,7.3928,64
+HYBRID gated news + intraday Thu/Fri,2,"{""L"": 20, ""thr"": 0.5, ""k"": 4}",8.7306,7.3928,64
+HYBRID gated news + intraday Thu/Fri,2,"{""L"": 20, ""thr"": 1, ""k"": 3}",8.9092,6.9167,60
+HYBRID gated news + intraday Thu/Fri,2,"{""L"": 20, ""thr"": 1, ""k"": 4}",8.9469,7.2064,61
+HYBRID gated news + intraday Thu/Fri,3,"{""L"": 20, ""thr"": 0.5, ""k"": 3}",7.3629,6.799,77
+HYBRID gated news + intraday Thu/Fri,3,"{""L"": 20, ""thr"": 0.5, ""k"": 4}",7.3629,6.799,77
+HYBRID gated news + intraday Thu/Fri,3,"{""L"": 20, ""thr"": 1, ""k"": 3}",7.1993,6.5945,76
+HYBRID gated news + intraday Thu/Fri,3,"{""L"": 20, ""thr"": 1, ""k"": 4}",7.2977,6.5945,76
+HYBRID gated news + intraday Thu/Fri,4,"{""L"": 20, ""thr"": 0.5, ""k"": 3}",5.7192,0.0756,75
+HYBRID gated news + intraday Thu/Fri,4,"{""L"": 20, ""thr"": 0.5, ""k"": 4}",5.7192,-0.5421,75
+HYBRID gated news + intraday Thu/Fri,4,"{""L"": 20, ""thr"": 1, ""k"": 3}",5.5435,0.926,72
+HYBRID gated news + intraday Thu/Fri,4,"{""L"": 20, ""thr"": 1, ""k"": 4}",5.6474,-0.1741,73
+HYBRID gated news + intraday Thu/Fri,5,"{""L"": 20, ""thr"": 0.5, ""k"": 3}",5.1683,0.3412,82
+HYBRID gated news + intraday Thu/Fri,5,"{""L"": 20, ""thr"": 0.5, ""k"": 4}",5.0659,0.5279,81
+HYBRID gated news + intraday Thu/Fri,5,"{""L"": 20, ""thr"": 1, ""k"": 3}",5.082,0.0357,81
+HYBRID gated news + intraday Thu/Fri,5,"{""L"": 20, ""thr"": 1, ""k"": 4}",5.0484,0.0146,82
+HYBRID news agrees with momentum,1,"{""k"": 1}",6.3814,2.5783,40
+HYBRID news agrees with momentum,1,"{""k"": 5}",6.3001,3.5458,35
+HYBRID news agrees with momentum,1,"{""k"": 20}",6.2026,2.9483,36
+HYBRID news agrees with momentum,2,"{""k"": 1}",4.9294,6.3141,45
+HYBRID news agrees with momentum,2,"{""k"": 5}",5.4649,5.195,35
+HYBRID news agrees with momentum,2,"{""k"": 20}",5.182,5.3161,33
+HYBRID news agrees with momentum,3,"{""k"": 1}",4.4313,3.8773,38
+HYBRID news agrees with momentum,3,"{""k"": 5}",4.8473,3.4111,47
+HYBRID news agrees with momentum,3,"{""k"": 20}",4.1139,4.5292,44
+HYBRID news agrees with momentum,4,"{""k"": 1}",3.6015,-1.1436,45
+HYBRID news agrees with momentum,4,"{""k"": 5}",3.6853,0.4942,42
+HYBRID news agrees with momentum,4,"{""k"": 20}",3.6582,-1.0565,37
+HYBRID news agrees with momentum,5,"{""k"": 1}",3.5693,1.4331,45
+HYBRID news agrees with momentum,5,"{""k"": 5}",3.2716,0.8328,39
+HYBRID news agrees with momentum,5,"{""k"": 20}",3.2791,-0.2141,35
+HYBRID gated news + gated alternation,1,"{""L"": 12, ""thr"": 0.5}",10.0748,4.7028,62
+HYBRID gated news + gated alternation,1,"{""L"": 12, ""thr"": 1}",10.4518,4.5734,57
+HYBRID gated news + gated alternation,1,"{""L"": 12, ""thr"": 1.5}",10.4717,4.5307,52
+HYBRID gated news + gated alternation,1,"{""L"": 20, ""thr"": 0.5}",9.2889,4.2679,69
+HYBRID gated news + gated alternation,1,"{""L"": 20, ""thr"": 1}",9.4157,3.8591,66
+HYBRID gated news + gated alternation,1,"{""L"": 20, ""thr"": 1.5}",9.4654,2.9294,60
+HYBRID gated news + gated alternation,1,"{""L"": 30, ""thr"": 0.5}",9.0572,4.7958,65
+HYBRID gated news + gated alternation,1,"{""L"": 30, ""thr"": 1}",9.1532,4.4698,65
+HYBRID gated news + gated alternation,1,"{""L"": 30, ""thr"": 1.5}",9.1532,3.66,65
+HYBRID gated news + gated alternation,2,"{""L"": 12, ""thr"": 0.5}",8.0353,7.6222,62
+HYBRID gated news + gated alternation,2,"{""L"": 12, ""thr"": 1}",8.212,7.4685,60
+HYBRID gated news + gated alternation,2,"{""L"": 12, ""thr"": 1.5}",8.3201,7.0162,58
+HYBRID gated news + gated alternation,2,"{""L"": 20, ""thr"": 0.5}",7.8354,7.3928,64
+HYBRID gated news + gated alternation,2,"{""L"": 20, ""thr"": 1}",7.8974,6.7962,59
+HYBRID gated news + gated alternation,2,"{""L"": 20, ""thr"": 1.5}",7.6757,6.9824,55
+HYBRID gated news + gated alternation,2,"{""L"": 30, ""thr"": 0.5}",8.2733,7.5578,65
+HYBRID gated news + gated alternation,2,"{""L"": 30, ""thr"": 1}",8.3047,7.5578,65
+HYBRID gated news + gated alternation,2,"{""L"": 30, ""thr"": 1.5}",7.9626,7.53,61
+HYBRID gated news + gated alternation,3,"{""L"": 12, ""thr"": 0.5}",6.6813,6.551,79
+HYBRID gated news + gated alternation,3,"{""L"": 12, ""thr"": 1}",6.7352,5.9098,73
+HYBRID gated news + gated alternation,3,"{""L"": 12, ""thr"": 1.5}",6.6769,5.6864,65
+HYBRID gated news + gated alternation,3,"{""L"": 20, ""thr"": 0.5}",6.5303,6.187,82
+HYBRID gated news + gated alternation,3,"{""L"": 20, ""thr"": 1}",6.2441,5.9787,81
+HYBRID gated news + gated alternation,3,"{""L"": 20, ""thr"": 1.5}",5.9219,5.251,75
+HYBRID gated news + gated alternation,3,"{""L"": 30, ""thr"": 0.5}",6.6837,6.8039,79
+HYBRID gated news + gated alternation,3,"{""L"": 30, ""thr"": 1}",6.6809,6.5975,78
+HYBRID gated news + gated alternation,3,"{""L"": 30, ""thr"": 1.5}",6.3058,6.7135,73
+HYBRID gated news + gated alternation,4,"{""L"": 12, ""thr"": 0.5}",5.2146,0.0202,69
+HYBRID gated news + gated alternation,4,"{""L"": 12, ""thr"": 1}",5.0687,0.6059,56
+HYBRID gated news + gated alternation,4,"{""L"": 12, ""thr"": 1.5}",4.9523,0.5582,44
+HYBRID gated news + gated alternation,4,"{""L"": 20, ""thr"": 0.5}",4.7938,-0.1227,61
+HYBRID gated news + gated alternation,4,"{""L"": 20, ""thr"": 1}",4.4759,1.0366,58
+HYBRID gated news + gated alternation,4,"{""L"": 20, ""thr"": 1.5}",3.977,1.3603,49
+HYBRID gated news + gated alternation,4,"{""L"": 30, ""thr"": 0.5}",5.0811,0.5768,76
+HYBRID gated news + gated alternation,4,"{""L"": 30, ""thr"": 1}",4.8832,0.8358,67
+HYBRID gated news + gated alternation,4,"{""L"": 30, ""thr"": 1.5}",4.4154,0.2396,58
+HYBRID gated news + gated alternation,5,"{""L"": 12, ""thr"": 0.5}",5.183,1.7278,45
+HYBRID gated news + gated alternation,5,"{""L"": 12, ""thr"": 1}",5.1017,1.5305,36
+HYBRID gated news + gated alternation,5,"{""L"": 12, ""thr"": 1.5}",4.8269,1.8486,28
+HYBRID gated news + gated alternation,5,"{""L"": 20, ""thr"": 0.5}",4.9762,1.9096,44
+HYBRID gated news + gated alternation,5,"{""L"": 20, ""thr"": 1}",4.8948,1.4029,35
+HYBRID gated news + gated alternation,5,"{""L"": 20, ""thr"": 1.5}",4.8663,2.0356,28
+HYBRID gated news + gated alternation,5,"{""L"": 30, ""thr"": 0.5}",5.2844,1.5752,38
+HYBRID gated news + gated alternation,5,"{""L"": 30, ""thr"": 1}",5.2959,2.4456,34
+HYBRID gated news + gated alternation,5,"{""L"": 30, ""thr"": 1.5}",5.1547,2.1864,33
+NEWS inventories all days,1,"{""wl"": 0.0}",1.7131,0.7051,37
+NEWS inventories all days,1,"{""wl"": 0.5}",1.7287,1.5711,74
+NEWS inventories all days,1,"{""wl"": 1.0}",1.5734,1.7798,74
+NEWS inventories all days,2,"{""wl"": 0.0}",0.993,2.959,41
+NEWS inventories all days,2,"{""wl"": 0.5}",1.3625,3.349,83
+NEWS inventories all days,2,"{""wl"": 1.0}",1.3656,3.249,83
+NEWS inventories all days,3,"{""wl"": 0.0}",1.1887,3.0066,40
+NEWS inventories all days,3,"{""wl"": 0.5}",1.7997,2.1965,81
+NEWS inventories all days,3,"{""wl"": 1.0}",1.8553,1.7491,81
+NEWS inventories all days,4,"{""wl"": 0.0}",1.8467,0.1024,44
+NEWS inventories all days,4,"{""wl"": 0.5}",2.0842,1.1613,87
+NEWS inventories all days,4,"{""wl"": 1.0}",2.024,1.4482,87
+NEWS inventories all days,5,"{""wl"": 0.0}",2.1436,2.2002,42
+NEWS inventories all days,5,"{""wl"": 0.5}",2.298,1.9499,84
+NEWS inventories all days,5,"{""wl"": 1.0}",2.258,1.645,84
+NEWS inventories all days gated,1,"{""L"": 40, ""thr"": -0.5}",1.6135,2.0472,58
+NEWS inventories all days gated,1,"{""L"": 40, ""thr"": 0}",1.312,2.1606,55
+NEWS inventories all days gated,1,"{""L"": 40, ""thr"": 0.5}",0.8171,1.7673,47
+NEWS inventories all days gated,1,"{""L"": 80, ""thr"": -0.5}",1.0506,1.8876,58
+NEWS inventories all days gated,1,"{""L"": 80, ""thr"": 0}",1.2058,1.235,44
+NEWS inventories all days gated,1,"{""L"": 80, ""thr"": 0.5}",0.971,2.3658,38
+NEWS inventories all days gated,1,"{""L"": 120, ""thr"": -0.5}",1.1909,1.5921,59
+NEWS inventories all days gated,1,"{""L"": 120, ""thr"": 0}",1.6404,1.8366,43
+NEWS inventories all days gated,1,"{""L"": 120, ""thr"": 0.5}",0.5696,1.733,37
+NEWS inventories all days gated,2,"{""L"": 40, ""thr"": -0.5}",1.4459,3.249,83
+NEWS inventories all days gated,2,"{""L"": 40, ""thr"": 0}",1.3558,2.8577,82
+NEWS inventories all days gated,2,"{""L"": 40, ""thr"": 0.5}",1.2863,1.6254,74
+NEWS inventories all days gated,2,"{""L"": 80, ""thr"": -0.5}",0.9193,3.249,83
+NEWS inventories all days gated,2,"{""L"": 80, ""thr"": 0}",0.7707,3.249,83
+NEWS inventories all days gated,2,"{""L"": 80, ""thr"": 0.5}",1.4462,3.249,83
+NEWS inventories all days gated,2,"{""L"": 120, ""thr"": -0.5}",0.9285,3.249,83
+NEWS inventories all days gated,2,"{""L"": 120, ""thr"": 0}",1.4189,3.249,83
+NEWS inventories all days gated,2,"{""L"": 120, ""thr"": 0.5}",0.8077,3.249,83
+NEWS inventories all days gated,3,"{""L"": 40, ""thr"": -0.5}",1.9947,1.7592,77
+NEWS inventories all days gated,3,"{""L"": 40, ""thr"": 0}",1.917,0.9866,74
+NEWS inventories all days gated,3,"{""L"": 40, ""thr"": 0.5}",1.4212,2.1152,57
+NEWS inventories all days gated,3,"{""L"": 80, ""thr"": -0.5}",1.4759,1.7491,81
+NEWS inventories all days gated,3,"{""L"": 80, ""thr"": 0}",1.3644,1.708,80
+NEWS inventories all days gated,3,"{""L"": 80, ""thr"": 0.5}",1.752,1.7592,77
+NEWS inventories all days gated,3,"{""L"": 120, ""thr"": -0.5}",1.5027,1.7491,81
+NEWS inventories all days gated,3,"{""L"": 120, ""thr"": 0}",1.9792,1.7491,81
+NEWS inventories all days gated,3,"{""L"": 120, ""thr"": 0.5}",1.3582,1.4526,79
+NEWS inventories all days gated,4,"{""L"": 40, ""thr"": -0.5}",2.1809,0.743,67
+NEWS inventories all days gated,4,"{""L"": 40, ""thr"": 0}",2.0206,0.9828,47
+NEWS inventories all days gated,4,"{""L"": 40, ""thr"": 0.5}",1.6801,1.0431,34
+NEWS inventories all days gated,4,"{""L"": 80, ""thr"": -0.5}",2.1212,1.2638,77
+NEWS inventories all days gated,4,"{""L"": 80, ""thr"": 0}",1.8646,0.983,60
+NEWS inventories all days gated,4,"{""L"": 80, ""thr"": 0.5}",2.3915,-0.5057,38
+NEWS inventories all days gated,4,"{""L"": 120, ""thr"": -0.5}",1.983,1.4482,87
+NEWS inventories all days gated,4,"{""L"": 120, ""thr"": 0}",2.129,1.4522,88
+NEWS inventories all days gated,4,"{""L"": 120, ""thr"": 0.5}",2.0766,0.6351,49
+NEWS inventories all days gated,5,"{""L"": 40, ""thr"": -0.5}",2.1043,1.3067,74
+NEWS inventories all days gated,5,"{""L"": 40, ""thr"": 0}",1.7951,1.551,63
+NEWS inventories all days gated,5,"{""L"": 40, ""thr"": 0.5}",1.5167,1.4448,55
+NEWS inventories all days gated,5,"{""L"": 80, ""thr"": -0.5}",2.2161,1.645,84
+NEWS inventories all days gated,5,"{""L"": 80, ""thr"": 0}",2.1512,1.3998,83
+NEWS inventories all days gated,5,"{""L"": 80, ""thr"": 0.5}",1.946,1.0649,69
+NEWS inventories all days gated,5,"{""L"": 120, ""thr"": -0.5}",2.258,1.645,84
+NEWS inventories all days gated,5,"{""L"": 120, ""thr"": 0}",2.2594,1.645,84
+NEWS inventories all days gated,5,"{""L"": 120, ""thr"": 0.5}",2.0302,1.657,80
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 8, ""thr"": 1}",7.2055,5.0946,80
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 8, ""thr"": 1.5}",7.1196,4.3594,82
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 8, ""thr"": 2}",7.0227,4.1206,84
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 8, ""thr"": 2.5}",6.751,1.6647,76
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 12, ""thr"": 1}",7.2034,5.2536,80
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 12, ""thr"": 1.5}",7.2034,5.1652,80
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 12, ""thr"": 2}",6.9728,4.6358,78
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 12, ""thr"": 2.5}",6.8741,2.6809,80
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 20, ""thr"": 1}",7.2034,5.3211,86
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 20, ""thr"": 1.5}",7.2034,5.3996,78
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 20, ""thr"": 2}",6.9728,5.7095,78
+HYBRID inventories + gated Thu/Fri,1,"{""L"": 20, ""thr"": 2.5}",6.9568,5.0167,80
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 8, ""thr"": 1}",6.187,7.2585,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 8, ""thr"": 1.5}",5.8674,7.2585,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 8, ""thr"": 2}",5.663,7.0335,79
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 8, ""thr"": 2.5}",4.6388,6.0308,83
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 12, ""thr"": 1}",6.2262,7.2585,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 12, ""thr"": 1.5}",6.2053,7.2585,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 12, ""thr"": 2}",6.0489,7.0347,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 12, ""thr"": 2.5}",5.3379,6.4223,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 20, ""thr"": 1}",6.2452,6.8875,81
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 20, ""thr"": 1.5}",6.2712,6.8219,77
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 20, ""thr"": 2}",6.3699,6.4981,79
+HYBRID inventories + gated Thu/Fri,2,"{""L"": 20, ""thr"": 2.5}",6.1551,6.3133,81
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 8, ""thr"": 1}",5.2911,6.2976,91
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 8, ""thr"": 1.5}",4.9478,6.3608,91
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 8, ""thr"": 2}",4.9473,6.2439,89
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 8, ""thr"": 2.5}",3.8001,5.9894,89
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 12, ""thr"": 1}",5.3356,6.698,95
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 12, ""thr"": 1.5}",5.3106,6.1672,91
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 12, ""thr"": 2}",5.1163,6.1844,91
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 12, ""thr"": 2.5}",4.2468,6.1844,91
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 20, ""thr"": 1}",5.2986,6.698,95
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 20, ""thr"": 1.5}",5.3065,6.698,95
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 20, ""thr"": 2}",5.3465,6.698,95
+HYBRID inventories + gated Thu/Fri,3,"{""L"": 20, ""thr"": 2.5}",5.0987,6.698,95
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 8, ""thr"": 1}",5.1579,0.2391,93
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 8, ""thr"": 1.5}",4.7834,0.834,93
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 8, ""thr"": 2}",4.5983,1.2788,89
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 8, ""thr"": 2.5}",3.0998,1.2788,89
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 12, ""thr"": 1}",5.2952,1.0982,93
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 12, ""thr"": 1.5}",5.1807,0.9373,89
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 12, ""thr"": 2}",4.8647,1.2645,85
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 12, ""thr"": 2.5}",3.7168,1.4482,87
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 20, ""thr"": 1}",5.2644,1.4401,97
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 20, ""thr"": 1.5}",5.2763,0.9006,93
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 20, ""thr"": 2}",5.3536,1.3057,89
+HYBRID inventories + gated Thu/Fri,4,"{""L"": 20, ""thr"": 2.5}",4.9807,1.4562,87
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 8, ""thr"": 1}",4.9133,1.1153,82
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 8, ""thr"": 1.5}",5.0436,1.5419,82
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 8, ""thr"": 2}",4.9823,2.0324,82
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 8, ""thr"": 2.5}",4.4447,1.645,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 12, ""thr"": 1}",5.1518,1.6556,82
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 12, ""thr"": 1.5}",5.0205,1.645,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 12, ""thr"": 2}",4.9768,1.645,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 12, ""thr"": 2.5}",4.7106,1.645,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 20, ""thr"": 1}",5.0257,1.0416,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 20, ""thr"": 1.5}",4.8947,1.645,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 20, ""thr"": 2}",4.8064,1.645,84
+HYBRID inventories + gated Thu/Fri,5,"{""L"": 20, ""thr"": 2.5}",4.74,1.645,84
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 12, ""thr"": 1.5, ""tgt"": 100}",7.4039,5.1919,80
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 12, ""thr"": 1.5, ""tgt"": 130}",7.2896,5.1609,80
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 12, ""thr"": 2, ""tgt"": 100}",7.1835,4.5842,78
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 12, ""thr"": 2, ""tgt"": 130}",7.0609,4.5857,78
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 20, ""thr"": 1.5, ""tgt"": 100}",7.4039,5.398,78
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 20, ""thr"": 1.5, ""tgt"": 130}",7.2896,5.4275,78
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 20, ""thr"": 2, ""tgt"": 100}",7.1835,5.5681,78
+HYBRID inventories + gated Thu/Fri + vol target,1,"{""L"": 20, ""thr"": 2, ""tgt"": 130}",7.0609,5.6097,78
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 12, ""thr"": 1.5, ""tgt"": 100}",6.2661,8.031,81
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 12, ""thr"": 1.5, ""tgt"": 130}",6.2054,7.8916,81
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 12, ""thr"": 2, ""tgt"": 100}",6.1173,7.811,81
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 12, ""thr"": 2, ""tgt"": 130}",6.0483,7.6659,81
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 20, ""thr"": 1.5, ""tgt"": 100}",6.3545,7.6605,77
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 20, ""thr"": 1.5, ""tgt"": 130}",6.2716,7.4842,77
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 20, ""thr"": 2, ""tgt"": 100}",6.4378,7.4358,79
+HYBRID inventories + gated Thu/Fri + vol target,2,"{""L"": 20, ""thr"": 2, ""tgt"": 130}",6.3707,7.2981,79
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 12, ""thr"": 1.5, ""tgt"": 100}",5.9601,5.8537,91
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 12, ""thr"": 1.5, ""tgt"": 130}",5.6535,6.0858,91
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 12, ""thr"": 2, ""tgt"": 100}",5.7257,5.8833,91
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 12, ""thr"": 2, ""tgt"": 130}",5.4412,6.1031,91
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 20, ""thr"": 1.5, ""tgt"": 100}",5.9482,6.423,95
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 20, ""thr"": 1.5, ""tgt"": 130}",5.6624,6.6296,95
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 20, ""thr"": 2, ""tgt"": 100}",5.9459,6.423,95
+HYBRID inventories + gated Thu/Fri + vol target,3,"{""L"": 20, ""thr"": 2, ""tgt"": 130}",5.6851,6.6296,95
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 12, ""thr"": 1.5, ""tgt"": 100}",6.0006,0.8062,89
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 12, ""thr"": 1.5, ""tgt"": 130}",5.5557,0.9596,89
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 12, ""thr"": 2, ""tgt"": 100}",5.709,1.1671,85
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 12, ""thr"": 2, ""tgt"": 130}",5.2964,1.2963,85
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 20, ""thr"": 1.5, ""tgt"": 100}",6.0203,0.7365,93
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 20, ""thr"": 1.5, ""tgt"": 130}",5.6092,0.9064,93
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 20, ""thr"": 2, ""tgt"": 100}",5.9989,1.1806,89
+HYBRID inventories + gated Thu/Fri + vol target,4,"{""L"": 20, ""thr"": 2, ""tgt"": 130}",5.5966,1.3291,89
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 12, ""thr"": 1.5, ""tgt"": 100}",5.4196,1.6144,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 12, ""thr"": 1.5, ""tgt"": 130}",5.3665,1.6669,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 12, ""thr"": 2, ""tgt"": 100}",5.4148,1.6144,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 12, ""thr"": 2, ""tgt"": 130}",5.3418,1.6669,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 20, ""thr"": 1.5, ""tgt"": 100}",5.3904,1.6144,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 20, ""thr"": 1.5, ""tgt"": 130}",5.2906,1.6669,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 20, ""thr"": 2, ""tgt"": 100}",5.3948,1.6144,84
+HYBRID inventories + gated Thu/Fri + vol target,5,"{""L"": 20, ""thr"": 2, ""tgt"": 130}",5.293,1.6669,84
+HYBRID inventories agrees with 5d trend,1,"{""k"": 1}",1.3337,0.143,60
+HYBRID inventories agrees with 5d trend,1,"{""k"": 5}",1.0292,0.8252,50
+HYBRID inventories agrees with 5d trend,1,"{""k"": 20}",0.6748,-0.6745,50
+HYBRID inventories agrees with 5d trend,2,"{""k"": 1}",0.5411,3.5483,56
+HYBRID inventories agrees with 5d trend,2,"{""k"": 5}",0.8042,2.3932,46
+HYBRID inventories agrees with 5d trend,2,"{""k"": 20}",-0.0749,2.0276,42
+HYBRID inventories agrees with 5d trend,3,"{""k"": 1}",1.4349,-0.2211,65
+HYBRID inventories agrees with 5d trend,3,"{""k"": 5}",1.4273,-0.3784,55
+HYBRID inventories agrees with 5d trend,3,"{""k"": 20}",0.2633,1.201,47
+HYBRID inventories agrees with 5d trend,4,"{""k"": 1}",1.1315,-0.6171,61
+HYBRID inventories agrees with 5d trend,4,"{""k"": 5}",1.009,0.7028,52
+HYBRID inventories agrees with 5d trend,4,"{""k"": 20}",0.5617,-0.4861,46
+HYBRID inventories agrees with 5d trend,5,"{""k"": 1}",1.2267,2.5297,53
+HYBRID inventories agrees with 5d trend,5,"{""k"": 5}",1.0614,2.3112,47
+HYBRID inventories agrees with 5d trend,5,"{""k"": 20}",1.0026,1.1687,44

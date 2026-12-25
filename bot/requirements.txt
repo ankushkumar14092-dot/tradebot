@@ -1,0 +1,8 @@
+httpx>=0.27
+websockets>=13
+# research / tests only:
+numpy
+pandas
+scipy
+matplotlib
+pytest

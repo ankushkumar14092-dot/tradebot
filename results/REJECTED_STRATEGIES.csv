@@ -1,0 +1,26 @@
+family,mean_test_sharpe_all,min_fold_sharpe,folds_positive,worst_dd_pct,min_trades,reason
+HYBRID inventories + gated Thu/Fri,3.645,1.098,5,15.368,79,"Thu/Fri overlay inactive since day ~1050 (1 trade day in 3 blocks): adds complexity, no recent value"
+HYBRID inventories + gated Thu/Fri + vol target,3.616,0.906,5,16.543,79,no gain from vol targeting
+HYBRID gated news + vol target,3.527,0.498,5,7.771,26,early-fold performance comes from the decayed Thu/Fri rules; late folds ~1; complex
+HYBRID gated news + gated alternation,3.411,0.332,5,14.37,26,same decay problem + unstable alternation component
+NEWS Mon+Thu+Fri fixed,3.204,-0.022,4,16.539,65,inherits Thu/Fri decay (fold5 ~0)
+NEWS Mon+Thu+Fri gated,3.115,-0.084,4,13.769,23,gate switches Thu/Fri off recently; only Mon part works: dominated by simpler inventories rule
+NEWS adaptive selector,2.996,0.023,5,13.758,17,too few trades per fold (17-60); weak late folds
+HYBRID gated news + intraday Thu/Fri,2.752,-0.542,4,15.805,64,negative in folds 4-5
+NEWS Thu+Fri fixed,2.743,-0.947,2,16.777,56,decayed after day ~1050; negative in folds 3-5
+NEWS inventories all days gated,2.092,1.043,5,12.254,34,gate never improved on the ungated rule
+NEWS Fri energy fixed,1.95,-1.052,2,15.541,34,best early rule (t=10) but decayed to ~0 after day ~1050; fails folds 3-5
+NEWS Thu supply fixed,1.943,-1.164,4,10.259,34,decayed to ~0 after day ~1050; fails folds 3-5
+NEWS Mon-Wed inventories fixed,1.861,0.903,5,12.923,66,dominated by all-days version (late-fold Sharpe lower)
+HYBRID news agrees with momentum,1.834,-1.056,4,18.913,35,"filter removes the signal, no gain"
+NEWS Mon inventories fixed,1.533,1.066,5,7.692,34,works (Sharpe>1 in all 5 folds) but only 34 trades/fold and half the sample unused; dominated by all-days version
+HYBRID inventories agrees with 5d trend,1.354,-0.486,3,15.91,46,"filter halves trades, lowers Sharpe"
+PRICE high-volume reversal,0.809,-0.691,4,10.51,19,"positive in-sample, sign flips in the recent regime (recent high-volume days now continue)"
+PRICE intraday trend,-0.105,-1.685,3,32.6,165,1-bar-pair continuation vanished after day ~1000; DD 20%; costs
+BASE long only,-0.319,-2.25,2,28.424,1,no edge: buy-and-hold has negative drift in this history
+PRICE momentum,-0.573,-1.388,1,23.649,27,no persistent momentum; Sharpe<0 on average
+PRICE vol-target momentum,-0.632,-2.409,1,22.905,3,"worst DD 23%, negative"
+PRICE breakout,-0.727,-2.391,1,33.712,2,too few trades and negative mean
+NEWS naive sentiment,-0.844,-1.926,1,19.661,78,sentiment sign has no robust reaction (negative Sharpe in 4/5 folds); costs dominate
+PRICE reversal,-0.897,-2.348,2,33.902,1,no persistent reversal
+PRICE gated alternation,-1.056,-3.349,1,13.201,4,2-day cycle comes and goes; gate lags the regime; negative on average

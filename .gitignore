@@ -1,0 +1,6 @@
+.env
+logs/
+state.json
+__pycache__/
+*.pyc
+live_stdout.txt

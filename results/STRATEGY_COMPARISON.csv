@@ -1,0 +1,28 @@
+family,mean_test_sharpe_f1_4,test_sharpe_f5,mean_test_sharpe_all,min_fold_sharpe,folds_positive,mean_net_pct,worst_dd_pct,mean_trades,min_trades,decision,reason
+"FINAL: INVENTORIES-FLIP (cap 12, order-level fills)",1.976,3.086,2.198,1.121,5,16.094,8.677,84.8,81,SELECTED,see FINAL_RECOMMENDATION.md
+HYBRID inventories + gated Thu/Fri,3.885,2.684,3.645,1.098,5,49.156,15.368,86.8,79,REJECTED,"Thu/Fri overlay inactive since day ~1050 (1 trade day in 3 blocks): adds complexity, no recent value"
+HYBRID inventories + gated Thu/Fri + vol target,3.931,2.355,3.616,0.906,5,44.071,16.543,86.4,79,REJECTED,no gain from vol targeting
+HYBRID gated news + vol target,4.24,0.679,3.527,0.498,5,23.104,7.771,50.0,26,REJECTED,early-fold performance comes from the decayed Thu/Fri rules; late folds ~1; complex
+HYBRID gated news + gated alternation,4.18,0.332,3.411,0.332,5,36.114,14.37,54.8,26,REJECTED,same decay problem + unstable alternation component
+NEWS Mon+Thu+Fri fixed,4.011,-0.022,3.204,-0.022,4,36.143,16.539,70.8,65,REJECTED,inherits Thu/Fri decay (fold5 ~0)
+NEWS Mon+Thu+Fri gated,3.811,0.332,3.115,-0.084,4,30.969,13.769,45.2,23,REJECTED,gate switches Thu/Fri off recently; only Mon part works: dominated by simpler inventories rule
+NEWS adaptive selector,3.596,0.595,2.996,0.023,5,19.65,13.758,32.2,17,REJECTED,too few trades per fold (17-60); weak late folds
+HYBRID gated news + intraday Thu/Fri,3.576,-0.542,2.752,-0.542,4,31.666,15.805,72.4,64,REJECTED,negative in folds 4-5
+NEWS Thu+Fri fixed,3.666,-0.947,2.743,-0.947,2,27.018,16.777,57.8,56,REJECTED,decayed after day ~1050; negative in folds 3-5
+NEWS inventories all days gated,1.924,2.763,2.092,1.043,5,24.634,12.254,73.4,34,REJECTED,gate never improved on the ungated rule
+NEWS Fri energy fixed,2.494,-0.225,1.95,-1.052,2,13.069,15.541,34.0,34,REJECTED,best early rule (t=10) but decayed to ~0 after day ~1050; fails folds 3-5
+NEWS Thu supply fixed,2.72,-1.164,1.943,-1.164,4,12.779,10.259,34.0,34,REJECTED,decayed to ~0 after day ~1050; fails folds 3-5
+NEWS Mon-Wed inventories fixed,2.1,0.903,1.861,0.903,5,17.584,12.923,68.4,66,REJECTED,dominated by all-days version (late-fold Sharpe lower)
+HYBRID news agrees with momentum,2.212,0.322,1.834,-1.056,4,13.83,18.913,38.6,35,REJECTED,"filter removes the signal, no gain"
+NEWS inventories all days,1.798,1.599,1.758,0.102,5,20.031,12.254,67.2,44,SELECTED (as parameter-free +-1 INVENTORIES-FLIP),validation chose the long-flat variant in some folds -> lower; the full +-1 rule is the SELECTED one (parameter-free)
+NEWS Mon inventories fixed,1.65,1.066,1.533,1.066,5,7.983,7.692,34.0,34,REJECTED,works (Sharpe>1 in all 5 folds) but only 34 trades/fold and half the sample unused; dominated by all-days version
+HYBRID inventories agrees with 5d trend,0.999,2.772,1.354,-0.486,3,11.104,15.91,52.4,46,REJECTED,"filter halves trades, lowers Sharpe"
+PRICE high-volume reversal,1.185,-0.691,0.809,-0.691,4,4.621,10.51,26.8,19,REJECTED,"positive in-sample, sign flips in the recent regime (recent high-volume days now continue)"
+PRICE intraday trend,0.29,-1.685,-0.105,-1.685,3,-1.534,32.6,166.8,165,REJECTED,1-bar-pair continuation vanished after day ~1000; DD 20%; costs
+BASE long only,-0.612,0.852,-0.319,-2.25,2,-5.021,28.424,1.0,1,REJECTED,no edge: buy-and-hold has negative drift in this history
+PRICE momentum,-0.821,0.418,-0.573,-1.388,1,-8.523,23.649,41.2,27,REJECTED,no persistent momentum; Sharpe<0 on average
+PRICE vol-target momentum,-0.243,-2.186,-0.632,-2.409,1,-6.662,22.905,19.0,3,REJECTED,"worst DD 23%, negative"
+PRICE breakout,-1.022,0.455,-0.727,-2.391,1,-10.135,33.712,7.0,2,REJECTED,too few trades and negative mean
+NEWS naive sentiment,-0.69,-1.459,-0.844,-1.926,1,-8.444,19.661,92.0,78,REJECTED,sentiment sign has no robust reaction (negative Sharpe in 4/5 folds); costs dominate
+PRICE reversal,-1.415,1.176,-0.897,-2.348,2,-11.995,33.902,28.2,1,REJECTED,no persistent reversal
+PRICE gated alternation,-0.873,-1.79,-1.056,-3.349,1,-0.063,13.201,27.8,4,REJECTED,2-day cycle comes and goes; gate lags the regime; negative on average
